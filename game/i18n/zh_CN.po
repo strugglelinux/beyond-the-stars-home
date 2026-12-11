@@ -1,0 +1,2265 @@
+msgid ""
+msgstr ""
+"Language: zh_CN\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "DOCK_TITLE"
+msgstr "废弃第九船坞"
+
+msgid "DOCK_CHAPTER"
+msgstr "X—17   /   第一章 · 灰烬中的起航"
+
+msgid "LANGUAGE"
+msgstr "语言"
+
+msgid "GOAL_A"
+msgstr "拾取脉冲工具，前往上层检修台修复 A 路。"
+
+msgid "GOAL_B"
+msgstr "击退侦察无人机，修复 B 路电源。"
+
+msgid "GOAL_GATE"
+msgstr "两路供电正常，前往闸门控制台。"
+
+msgid "GOAL_BOARD"
+msgstr "按 E / X 登上归燕号"
+
+msgid "GOAL_DONE"
+msgstr "已登上归燕号"
+
+msgid "MARKER_A"
+msgstr "A / 上层供电"
+
+msgid "MARKER_B"
+msgstr "B / 支线供电"
+
+msgid "MARKER_GATE"
+msgstr "闸门主控"
+
+msgid "MARKER_BOARD"
+msgstr "归燕号登船口"
+
+msgid "CHECKPOINT"
+msgstr "检查点 %02d"
+
+msgid "CHECKPOINT_ENTRANCE"
+msgstr "检查点 · 船坞入口"
+
+msgid "CHECKPOINT_SAVED"
+msgstr "检查点 %02d · 已保存"
+
+msgid "CHECKPOINT_SESSION"
+msgstr "检查点 %02d · 本次游玩有效"
+
+msgid "NOTICE_ENTER"
+msgstr "进入第九船坞"
+
+msgid "NOTICE_LOAD"
+msgstr "已读取船坞检查点"
+
+msgid "NOTICE_FELL"
+msgstr "跌入检修井 · 已恢复到最近的检查点"
+
+msgid "NOTICE_RESTORE"
+msgstr "已恢复到最近的检查点"
+
+msgid "NOTICE_A"
+msgstr "A 路供电稳定。沿通道寻找 B 路检修台。"
+
+msgid "NOTICE_B"
+msgstr "两路供电已恢复。现在可以操作闸门主控。"
+
+msgid "NOTICE_GATE"
+msgstr "闸门开启。归燕号停在后方泊位。"
+
+msgid "NOTICE_SAVED"
+msgstr "检查点 %02d 已保存 · 按 R 可随时恢复"
+
+msgid "NOTICE_SESSION"
+msgstr "检查点 %02d 已激活 · 存盘不可用，本次游玩仍可恢复"
+
+msgid "NOTICE_RESTART"
+msgstr "从船坞入口重新开始"
+
+msgid "NOTICE_RESTART_ERROR"
+msgstr "本次已重新开始，旧存档未能清除"
+
+msgid "PROMPT_A"
+msgstr "修复 A 路电源"
+
+msgid "PROMPT_B"
+msgstr "修复 B 路电源"
+
+msgid "PROMPT_GATE"
+msgstr "开启船坞闸门"
+
+msgid "PROMPT_BOARD"
+msgstr "登上归燕号"
+
+msgid "INTERACT_HOLD"
+msgstr "按住 E / X  ·  %s"
+
+msgid "INTERACT_PRESS"
+msgstr "按 E / X  ·  %s"
+
+msgid "GATE_NO_POWER"
+msgstr "闸门断电 · 先修复 A / B 两路供电"
+
+msgid "CONTROLS"
+msgstr "A/D 移动    Shift 奔跑    空格 跳跃    S 趴下    J 射击    I/K 斜瞄    L 锁定瞄准    E 交互    R 恢复"
+
+msgid "BEACON"
+msgstr "灯塔  /  船内通讯"
+
+msgid "RETURN_CHECKPOINT"
+msgstr "返回检查点"
+
+msgid "RESTART_DOCK"
+msgstr "从入口重新开始"
+
+msgid "SKIP"
+msgstr "跳过  Esc"
+
+msgid "SHOT_DOCK"
+msgstr "X—17  /  废弃第九船坞"
+
+msgid "LINE_BOARD"
+msgstr "舱门闭合。欢迎登船，维修员。"
+
+msgid "LINE_THRUST"
+msgstr "辅助电源接通。开始低速滑行测试。"
+
+msgid "LINE_CORE"
+msgstr "常规推进正常。跃迁核心缺失。"
+
+msgid "PULSE_PICKUP"
+msgstr "脉冲工具 · 靠近拾取"
+
+msgid "UPGRADE_BENCH"
+msgstr "武器升级台"
+
+msgid "WEAPON_FOUND"
+msgstr "已拾取脉冲工具 · 按住 J 射击"
+
+msgid "WEAPON_UPGRADED"
+msgstr "脉冲工具已升级至 %d 级"
+
+msgid "WEAPON_HUD"
+msgstr "脉冲工具 S%d · 零件 %d"
+
+msgid "HEALTH_HUD"
+msgstr "生命 %d/%d"
+
+msgid "UPGRADE_HINT"
+msgstr "E / X · 消耗 %d 个零件升级武器"
+
+msgid "MAX_POWER"
+msgstr "脉冲工具已升至最高等级"
+
+msgid "NOTICE_DOWN"
+msgstr "生命耗尽 · 已恢复检查点"
+
+msgid "CLEAR_FIRST"
+msgstr "请先击退剩余安保机械：%d"
+
+msgid "BAY_RELEASE"
+msgstr "解锁隔离闸门"
+
+msgid "BAY_FREIGHT"
+msgstr "上吊机平台切断顶置炮供电，再清理货运区。"
+
+msgid "BAY_FURNACE"
+msgstr "躲过检修栈桥电弧，到高处关闭冷却阀。"
+
+msgid "BAY_SECURITY"
+msgstr "救出矿工。恢复升降机，攻击吊炮的蓝色核心。"
+
+msgid "FREIGHT_PANEL"
+msgstr "货运区控制台"
+
+msgid "FURNACE_PANEL"
+msgstr "冷却中继"
+
+msgid "SECURITY_PANEL"
+msgstr "泊位控制台"
+
+msgid "BOSS_GOAL"
+msgstr "击败安保钻机，攻击蓝色散热口。"
+
+msgid "BOSS_SHIELDED"
+msgstr "安保钻机  ·  攻击预警"
+
+msgid "BOSS_OPEN"
+msgstr "安保钻机  ·  散热口暴露"
+
+msgid "BOSS_CLEARED"
+msgstr "安保钻机已停机 · 可以登船"
+
+msgid "FREIGHT_RELAY"
+msgstr "吊机断路器"
+
+msgid "FURNACE_RELAY"
+msgstr "冷却阀"
+
+msgid "SECURITY_RELAY"
+msgstr "撤离升降机"
+
+msgid "RELAY_ONLINE"
+msgstr "检修中继已恢复"
+
+msgid "RELAY_HOLD"
+msgstr "按住 E / X 恢复检修中继"
+
+msgid "RELAY_REQUIRED"
+msgstr "请先恢复上层平台的检修中继"
+
+msgid "RESTART_CONFIRM"
+msgstr "从入口重新开始会清除船坞检查点、后续旅程进度和武器升级。确定继续吗？"
+
+msgid "RESTART_OK"
+msgstr "重新开始"
+
+msgid "RESTART_CANCEL"
+msgstr "继续游戏"
+
+msgid "SKIP_BUTTON"
+msgstr "跳过"
+
+msgid "SHOT_ASCENT"
+msgstr "X—17  /  高层大气"
+
+msgid "SHOT_ORBIT"
+msgstr "X—17 星系  /  轨道航行"
+
+msgid "SHOT_APPROACH"
+msgstr "铸环卫星  /  轨道接近"
+
+msgid "SHOT_LANDING"
+msgstr "铸环卫星  /  矿场能源站"
+
+msgid "LINE_ASCENT"
+msgstr "即将穿过尘暴带，准备进入轨道。"
+
+msgid "LINE_TRANSIT"
+msgstr "常规引擎足以抵达铸环卫星。跟随着陆信标。"
+
+msgid "LINE_APPROACH"
+msgstr "已目视铸环卫星，开始下降，前往矿场能源站。"
+
+msgid "LINE_LANDING"
+msgstr "着陆确认。矿场能源站就在前方的平台尽头。"
+
+msgid "FOUNDRY_CHAPTER"
+msgstr "01-2  /  铸环卫星"
+
+msgid "FOUNDRY_LEVEL"
+msgstr "矿场能源站"
+
+msgid "FOUNDRY_LANDED"
+msgstr "归燕号已着陆  ·  地面通道已开启"
+
+msgid "FOUNDRY_OBJECTIVE"
+msgstr "离开着陆平台，查看前方能源站终端。"
+
+msgid "FOUNDRY_CONTROLS"
+msgstr "A / D 或方向键 移动     空格 跳跃     E / X 查看终端     R 返回船坞检查点"
+
+msgid "FOUNDRY_TERMINAL"
+msgstr "E / X  ·  查看终端"
+
+msgid "FOUNDRY_TERMINAL_OFFLINE"
+msgstr "能源站入口已封锁"
+
+msgid "FOUNDRY_TERMINAL_READ"
+msgstr "跃迁核心就在里面。再次按交互键进入。"
+
+msgid "PRO_GAME"
+msgstr "归途：星海彼端"
+
+msgid "PRO_TITLE"
+msgstr "祖母说，雨是甜的"
+
+msgid "PRO_X17"
+msgstr "序章  /  殖民星 X—17"
+
+msgid "PRO_COLONY"
+msgstr "X—17 从不下雨。远疆联合公司告诉孩子们，地球早已毁灭。"
+
+msgid "PRO_CHILDHOOD"
+msgstr "林远 · 七岁"
+
+msgid "PRO_RAIN"
+msgstr "走廊的冷凝管破了。林远仰起脸问：“奶奶，地球上的雨也是这样的吗？”"
+
+msgid "PRO_OCEAN"
+msgstr "祖母也没去过地球。她把旧纪录片里的海投在墙上，陪林远一遍遍听潮声。"
+
+msgid "PRO_INHERITANCE"
+msgstr "两百年前的约定"
+
+msgid "PRO_PROMISE"
+msgstr "种子盒里刻着先祖留下的话：“等我们安顿下来，就接你们回家。”"
+
+msgid "PRO_REPAIR"
+msgstr "林远 · 十九岁"
+
+msgid "PRO_CHIP"
+msgstr "祖母去世后，林远在种子盒夹层发现一枚导航芯片，里面留着失踪的母亲林岚的录音。"
+
+msgid "PRO_SIGNAL"
+msgstr "芯片里的呼叫"
+
+msgid "PRO_RADIO"
+msgstr "“这里是太阳系外缘接收站。致所有失联殖民船队——”"
+
+msgid "PRO_DOCK_LOCATION"
+msgstr "X—17  /  废弃第九船坞"
+
+msgid "PRO_COORDINATES"
+msgstr "阿砾帮林远在离线设备上核对录音。芯片里的坐标指向废弃第九船坞。"
+
+msgid "PRO_ENTRY"
+msgstr "检修夜，两人潜入船坞寻找能起航的船。林远得先想办法恢复供电。"
+
+msgid "PRO_SKIP"
+msgstr "跳过序章 · Esc"
+
+msgid "PRO_SKIP_BUTTON"
+msgstr "跳过序章"
+
+msgid "ALI_LOCKDOWN"
+msgstr "阿砾：公司封死了船坞。试试你母亲留下的吊机线路。"
+
+msgid "ALI_CRANE"
+msgstr "阿砾：是她留下的线路。吊机通道安全了。"
+
+msgid "ALI_TRAPPED"
+msgstr "阿砾：下面还有矿工被困。先恢复他们的升降机。"
+
+msgid "ALI_COOLANT"
+msgstr "阿砾：电弧停了。我去升降机接他们。"
+
+msgid "ALI_EVACUATED"
+msgstr "阿砾：人都撤出来了。矿工给归燕号送了氧气。"
+
+msgid "AUDIO_SETTINGS"
+msgstr "音频设置"
+
+msgid "AUDIO_MASTER"
+msgstr "总音量"
+
+msgid "AUDIO_MUSIC"
+msgstr "背景音乐"
+
+msgid "AUDIO_EFFECTS"
+msgstr "游戏音效"
+
+msgid "AUDIO_CLOSE"
+msgstr "完成"
+
+msgid "JOURNEY_CH_0"
+msgstr "01 · 灰烬中的起航"
+
+msgid "JOURNEY_REWARD_0"
+msgstr "核心已装入归燕号，下一站澜星"
+
+msgid "JOURNEY_CH_1"
+msgstr "02 · 沉没之海"
+
+msgid "JOURNEY_REWARD_1"
+msgstr "氘燃料已加注，苏弥加入船队"
+
+msgid "JOURNEY_CH_2"
+msgstr "03 · 拾荒者的王国"
+
+msgid "JOURNEY_REWARD_2"
+msgstr "装甲与天线安装完成，凯恩指路镜城"
+
+msgid "JOURNEY_CH_3"
+msgstr "04 · 被删除的故乡"
+
+msgid "JOURNEY_REWARD_3"
+msgstr "已取得地球坐标，林岚被关在永夜"
+
+msgid "JOURNEY_CH_4"
+msgstr "05 · 永夜里的灯"
+
+msgid "JOURNEY_REWARD_4"
+msgstr "人员撤离，运输船与归燕号会合"
+
+msgid "JOURNEY_CH_5"
+msgstr "06 · 最后一道门"
+
+msgid "JOURNEY_REWARD_5"
+msgstr "日冕关已开启，地球收到呼叫"
+
+msgid "JOURNEY_CH_6"
+msgstr "07 · 地球近岸"
+
+msgid "JOURNEY_REWARD_6"
+msgstr "收到，灯塔。修好就出发。"
+
+msgid "JOURNEY_R0"
+msgstr "冒名维修单"
+
+msgid "JOURNEY_R0_INTRO"
+msgstr "灯塔：公司追踪了你的芯片，巡逻队已经到了。"
+
+msgid "JOURNEY_R0_TASK0"
+msgstr "复制维修通行码"
+
+msgid "JOURNEY_R0_RADIO0"
+msgstr "林远：拿到权限了。待报废核心就在装卸栈桥。"
+
+msgid "JOURNEY_R0_TASK1"
+msgstr "取回跃迁核心"
+
+msgid "JOURNEY_R0_RADIO1"
+msgstr "阿砾：我把核心送去归燕号。矿井里响起坍塌警报了。"
+
+msgid "JOURNEY_R1"
+msgstr "折返矿井"
+
+msgid "JOURNEY_R1_INTRO"
+msgstr "阿砾：另一班矿工躲在安全门后。打通撤离通道，我来撑住支架。"
+
+msgid "JOURNEY_R1_TASK0"
+msgstr "打开矿工安全门"
+
+msgid "JOURNEY_R1_RADIO0"
+msgstr "阿砾：矿工出来了。沿地面灯前进，或跳上检修栈道掩护他们。"
+
+msgid "JOURNEY_R1_TASK1"
+msgstr "在撤离点接应矿工"
+
+msgid "JOURNEY_R1_RADIO1"
+msgstr "矿工：带上备用氧气。真找到能去的地方，记得捎句话。"
+
+msgid "JOURNEY_R2"
+msgstr "配额港"
+
+msgid "JOURNEY_R2_INTRO"
+msgstr "苏弥：他们要拆诊所的滤膜。这里到处都是海，孩子们却得排队等水。"
+
+msgid "JOURNEY_R2_TASK0"
+msgstr "帮苏弥取回诊所滤膜"
+
+msgid "JOURNEY_R2_RADIO0"
+msgstr "苏弥：带上我的散射模块，鱼雷巡逻队堵住了潜艇。"
+
+msgid "JOURNEY_R2_TASK1"
+msgstr "与检修潜水器会合"
+
+msgid "JOURNEY_R2_RADIO1"
+msgstr "苏弥：潜水器在这里。过装卸桥到远端供能台。"
+
+msgid "JOURNEY_R3"
+msgstr "下潜旧城"
+
+msgid "JOURNEY_R3_INTRO"
+msgstr "苏弥：那以前是学校。批准钻探的和向我们出售撤离服务的，是同一家公司。"
+
+msgid "JOURNEY_R3_TASK0"
+msgstr "平衡检修气闸的压力"
+
+msgid "JOURNEY_R3_RADIO0"
+msgstr "灯塔：近处喷涌已停。过了学校还有一座喷口，检修台能从上方绕过去。"
+
+msgid "JOURNEY_R3_TASK1"
+msgstr "找到提炼厂干式气闸"
+
+msgid "JOURNEY_R3_RADIO1"
+msgstr "苏弥：气闸后面是阀组，维护日志应该在更深处。"
+
+msgid "JOURNEY_R4"
+msgstr "深潮作业井"
+
+msgid "JOURNEY_R4_INTRO"
+msgstr "苏弥：断潮巨蛇就在前面。跳过回潮，趴下躲过下扫激光，小心增压喷流。"
+
+msgid "JOURNEY_R4_TASK0"
+msgstr "开启高压排水阀"
+
+msgid "JOURNEY_R4_RADIO0"
+msgstr "苏弥：水压稳住了。跳过火浪，趴躲激光。击毁巨蛇后，再用出口的密封板堵住裂口。"
+
+msgid "JOURNEY_R4_TASK1"
+msgstr "跨过断桥，抵达封堵台"
+
+msgid "JOURNEY_R4_RADIO1"
+msgstr "苏弥：港口重新有净水了。我跟你们去找完整的生态修复资料。"
+
+msgid "JOURNEY_R5"
+msgstr "断环求救"
+
+msgid "JOURNEY_R5_INTRO"
+msgstr "灯塔：求救信标藏在残骸里。铁冠已经用捕获缆锁住归燕号。"
+
+msgid "JOURNEY_R5_TASK0"
+msgstr "解除捕获锚"
+
+msgid "JOURNEY_R5_RADIO0"
+msgstr "凯恩：走残骸通道。按住跳跃键，跨过断开的轨道。"
+
+msgid "JOURNEY_R5_TASK1"
+msgstr "打开残骸船坞气闸"
+
+msgid "JOURNEY_R5_RADIO1"
+msgstr "凯恩：牢区在分拣场后面。我带你去吊臂通道。"
+
+msgid "JOURNEY_R6"
+msgstr "磁力吊轨"
+
+msgid "JOURNEY_R6_INTRO"
+msgstr "凯恩：双首的两条机臂各自供电。打断一侧可以拆开夹击，也可以直接打核心。"
+
+msgid "JOURNEY_R6_TASK0"
+msgstr "接住漂离的囚舱"
+
+msgid "JOURNEY_R6_RADIO0"
+msgstr "阿砾：囚舱已固定。跳过机兵的重拳，击倒它后再锁住旗舰。"
+
+msgid "JOURNEY_R6_TASK1"
+msgstr "越过脱轨段，到达旗舰气闸"
+
+msgid "JOURNEY_R6_RADIO1"
+msgstr "凯恩：工人给归燕号装了装甲和远距天线。我带你们去镜城。"
+
+msgid "JOURNEY_R7"
+msgstr "无人旅馆"
+
+msgid "JOURNEY_R7_INTRO"
+msgstr "司衡：您的预约仍然有效。请按所附坐标返回 X—17。"
+
+msgid "JOURNEY_R7_TASK0"
+msgstr "读取殖民船编号"
+
+msgid "JOURNEY_R7_RADIO0"
+msgstr "灯塔：返回路线会经过公司巡逻区。试试原始中继。"
+
+msgid "JOURNEY_R7_TASK1"
+msgstr "校准档案光路"
+
+msgid "JOURNEY_R7_RADIO1"
+msgstr "司衡：未验证广播正在隔离。防御访问已启动。"
+
+msgid "JOURNEY_R8"
+msgstr "原始命令"
+
+msgid "JOURNEY_R8_INTRO"
+msgstr "林远：地球的回信在司衡那里。进入阵列防区，等弹幕间隙打核心。"
+
+msgid "JOURNEY_R8_TASK0"
+msgstr "通过入口中继台恢复广播"
+
+msgid "JOURNEY_R8_RADIO0"
+msgstr "灯塔：司衡每轮会连续攻击两次。两招都躲过，等核心转青再开火。"
+
+msgid "JOURNEY_R8_TASK1"
+msgstr "跨过断层，取回原始命令"
+
+msgid "JOURNEY_R8_RADIO1"
+msgstr "司衡：隔离解除。我将向你们开放远距离通讯终端。"
+
+msgid "JOURNEY_R9"
+msgstr "冻结外墙"
+
+msgid "JOURNEY_R9_INTRO"
+msgstr "阿砾：靠近暖炉可以回暖。墙那边有人在敲。"
+
+msgid "JOURNEY_R9_TASK0"
+msgstr "修复供热回路"
+
+msgid "JOURNEY_R9_RADIO0"
+msgstr "林远：敲击声来自医务室。我好像知道是谁。"
+
+msgid "JOURNEY_R9_TASK1"
+msgstr "循敲击声找到医务牢房"
+
+msgid "JOURNEY_R9_RADIO1"
+msgstr "林远：医务室的门开了。跟紧，里面有人。"
+
+msgid "JOURNEY_R10"
+msgstr "在暴风雪中点火"
+
+msgid "JOURNEY_R10_INTRO"
+msgstr "林岚：熔冠骷髅堵住了撤离通道。前往熔炉，趁核心亮青色时开火。"
+
+msgid "JOURNEY_R10_TASK0"
+msgstr "打开换热机，给骷髅的熔炉泄压"
+
+msgid "JOURNEY_R10_RADIO0"
+msgstr "阿砾：泄压管接通了，炉火也更猛了。趁两轮攻击的间隙打核心。"
+
+msgid "JOURNEY_R10_TASK1"
+msgstr "跨过熔炉外沿，取走核心"
+
+msgid "JOURNEY_R10_RADIO1"
+msgstr "林岚：所有人都登船了。我们一起走。"
+
+msgid "JOURNEY_R11"
+msgstr "将证据送出去"
+
+msgid "JOURNEY_R11_INTRO"
+msgstr "总督要求交还获救者。归燕号拒绝了。打开中继，让各地听到理由。"
+
+msgid "JOURNEY_R11_TASK0"
+msgstr "接通外层中继"
+
+msgid "JOURNEY_R11_RADIO0"
+msgstr "苏弥：澜星收到证据了，镜城正在验证副本。"
+
+msgid "JOURNEY_R11_TASK1"
+msgstr "发出未经删改的档案"
+
+msgid "JOURNEY_R11_RADIO1"
+msgstr "凯恩：几艘公司舰停止了射击。去枢纽。"
+
+msgid "JOURNEY_R12"
+msgstr "灯塔的最后一项任务"
+
+msgid "JOURNEY_R12_INTRO"
+msgstr "灯塔：裂门监察者守在枢纽。进入防区，趁两轮攻击之间反击。"
+
+msgid "JOURNEY_R12_TASK0"
+msgstr "同步跃迁稳定器"
+
+msgid "JOURNEY_R12_RADIO0"
+msgstr "灯塔：信号已同步。击毁监察者，我就能迁入枢纽。"
+
+msgid "JOURNEY_R12_TASK1"
+msgstr "击败裂门监察者并确认灯塔迁移"
+
+msgid "JOURNEY_R12_RADIO1"
+msgstr "灯塔：迁移完成。我会守住这扇门。带船队通过。"
+
+msgid "JOURNEY_R13"
+msgstr "最后一道锁"
+
+msgid "JOURNEY_R13_INTRO"
+msgstr "林岚：九首销毁机在前方。盯住九个炮口的蓄力动作，及时换位。"
+
+msgid "JOURNEY_R13_TASK0"
+msgstr "切断销毁阵列护盾供电"
+
+msgid "JOURNEY_R13_RADIO0"
+msgstr "凯恩：护盾供电断了。起跳穿过贴地弹和上扬弹之间的空隙，高位齐射时趴下。它冲过来就往后退。"
+
+msgid "JOURNEY_R13_TASK1"
+msgstr "击毁九首销毁机并解除销毁锁"
+
+msgid "JOURNEY_R13_RADIO1"
+msgstr "灯塔：跃迁门已稳定。旗舰即将失压，先去接驳甲板。"
+
+msgid "JOURNEY_R14"
+msgstr "尾声 · 海岸上的小树"
+
+msgid "JOURNEY_NEXT"
+msgstr "前往出口"
+
+msgid "JOURNEY_FINISH"
+msgstr "返回归燕号"
+
+msgid "JOURNEY_HOLD"
+msgstr "按住 E / X 交互"
+
+msgid "JOURNEY_WAIT"
+msgstr "等待攻击结束"
+
+msgid "JOURNEY_BLOCKED"
+msgstr "先完成标记的目标"
+
+msgid "JOURNEY_RESTORE"
+msgstr "已恢复检查点"
+
+msgid "JOURNEY_SAVED"
+msgstr "检查点已保存"
+
+msgid "JOURNEY_EXIT"
+msgstr "出口"
+
+msgid "JOURNEY_ACTIONS"
+msgstr "J 射击    I/K 斜瞄    L 锁定瞄准    E 交互    R 恢复检查点    S 匍匐"
+
+msgid "JOURNEY_WARMTH"
+msgstr "热量 %d%%"
+
+msgid "JOURNEY_HEATER"
+msgstr "暖炉"
+
+msgid "JOURNEY_DOCK"
+msgstr "返回第九船坞"
+
+msgid "JOURNEY_END"
+msgstr "归途已开启"
+
+msgid "JOURNEY_UPGRADE"
+msgstr "E / X 升级脉冲工具（%d 零件）"
+
+msgid "JOURNEY_VALVE"
+msgstr "攻击来袭 · 寻找掩护"
+
+msgid "FOUNDRY_TERMINAL_ENTER"
+msgstr "E / X · 确认进站"
+
+msgid "JOURNEY_TIME"
+msgstr "剩余 %d 秒"
+
+msgid "TEST_BADGE"
+msgstr "调试模式 · F9"
+
+msgid "TEST_TITLE"
+msgstr "调试选关"
+
+msgid "TEST_BOSS_GROUP"
+msgstr "首领小关"
+
+msgid "TEST_BOSS_COMPLETE"
+msgstr "首领小关已完成"
+
+msgid "TEST_CHAPTERS"
+msgstr "章节"
+
+msgid "TEST_AREAS"
+msgstr "起始位置"
+
+msgid "TEST_NOTICE"
+msgstr "双击区域即可进入。调试进度与正式存档分开。"
+
+msgid "TEST_RETURN"
+msgstr "退出调试并恢复正式存档"
+
+msgid "TEST_LAUNCH"
+msgstr "进入调试"
+
+msgid "TEST_INTRO_DOCK"
+msgstr "序章与第九船坞"
+
+msgid "TEST_DOCK_A"
+msgstr "船坞入口 · A 路供电"
+
+msgid "TEST_DOCK_B"
+msgstr "侦察机战 · B 路供电"
+
+msgid "TEST_DOCK_GATE"
+msgstr "船坞总闸"
+
+msgid "TEST_DOCK_FREIGHT"
+msgstr "货运区 · 吊机断路器"
+
+msgid "TEST_DOCK_COOLING"
+msgstr "冷却管廊 · 冷却阀"
+
+msgid "TEST_DOCK_SECURITY"
+msgstr "安保区 · 撤离升降机"
+
+msgid "TEST_DOCK_DRILL"
+msgstr "安保钻机首领战"
+
+msgid "TEST_DOCK_BOARD"
+msgstr "发射泊位 · 登上归燕号"
+
+msgid "JOURNEY_01_4"
+msgstr "封锁闸口"
+
+msgid "JOURNEY_01_4_INTRO"
+msgstr "阿砾：先断开入口供能线。低位能避开冲撞，高台要防钻齿，别在火柱标记里久站。"
+
+msgid "JOURNEY_01_4_TASK0"
+msgstr "断开入口供能线并开战"
+
+msgid "JOURNEY_01_4_RADIO0"
+msgstr "阿砾：供能已断，向前进入战区。钻机冲来时跳过钻头。"
+
+msgid "JOURNEY_01_4_TASK1"
+msgstr "进入战区，击败封锁钻机"
+
+msgid "JOURNEY_01_4_RADIO1"
+msgstr "阿砾：钻机停顿时开火，看到火柱标记就移开。"
+
+msgid "JOURNEY_01_4_TASK2"
+msgstr "越过断桥，切断最后一根供能线"
+
+msgid "JOURNEY_01_4_RADIO2"
+msgstr "矿工：路口交给我们。归燕号可以起飞了。"
+
+msgid "JOURNEY_02_3"
+msgstr "提炼腹地"
+
+msgid "JOURNEY_02_3_INTRO"
+msgstr "苏弥：有三条管线还在向破口供液。按顺序关阀，再把维护日志复制出来。"
+
+msgid "JOURNEY_02_3_TASK0"
+msgstr "切换一号阀 · 进液"
+
+msgid "JOURNEY_02_3_RADIO0"
+msgstr "苏弥：进液已切断。第一处高压喷流关闭。"
+
+msgid "JOURNEY_02_3_TASK1"
+msgstr "切换二号阀 · 回流"
+
+msgid "JOURNEY_02_3_RADIO1"
+msgstr "阿砾：仓库里有密封板，我把它搬过去。"
+
+msgid "JOURNEY_02_3_TASK2"
+msgstr "切换三号阀 · 旁路"
+
+msgid "JOURNEY_02_3_RADIO2"
+msgstr "苏弥：维护终端可以接近了。趁商会删档前把日志取出来。"
+
+msgid "JOURNEY_02_3_TASK3"
+msgstr "复制维护日志"
+
+msgid "JOURNEY_02_3_RADIO3"
+msgstr "林远：维修板一直有库存，继续生产的命令也是几个月前就签的。"
+
+msgid "JOURNEY_03_2"
+msgstr "残骸船坞"
+
+msgid "JOURNEY_03_2_INTRO"
+msgstr "凯恩：下一段断口跳不过去。先用磁力吊臂把货台牵引到中间。"
+
+msgid "JOURNEY_03_2_TASK0"
+msgstr "将货台牵引到断口中间"
+
+msgid "JOURNEY_03_2_RADIO0"
+msgstr "凯恩：货台已锁定。先跳上货台，再从它跳到对岸。"
+
+msgid "JOURNEY_03_2_TASK1"
+msgstr "打开分拣区气闸"
+
+msgid "JOURNEY_03_2_RADIO1"
+msgstr "领航员：几年前我在这里见过一个叫林岚的人。他们把她送到了更远的地方。"
+
+msgid "JOURNEY_03_3"
+msgstr "名单上的人"
+
+msgid "JOURNEY_03_3_INTRO"
+msgstr "囚犯：凯恩？送我们来的船就是你开的。拘押区的扫描器可以趴着躲过去。"
+
+msgid "JOURNEY_03_3_TASK0"
+msgstr "关闭拘押区扫描器"
+
+msgid "JOURNEY_03_3_RADIO0"
+msgstr "凯恩：是我开的。我会交出飞行记录。前面就是拘押区释放终端。"
+
+msgid "JOURNEY_03_3_TASK1"
+msgstr "释放囚犯并登记姓名"
+
+msgid "JOURNEY_03_3_RADIO1"
+msgstr "灯塔：囚舱脱离了。磁力吊轨还能把它接回来。"
+
+msgid "JOURNEY_04_2"
+msgstr "合约深层"
+
+msgid "JOURNEY_04_2_INTRO"
+msgstr "灯塔：沿虚线校准两面镜子，把光送到棱镜，再用棱镜打开档案通路。"
+
+msgid "JOURNEY_04_2_TASK0"
+msgstr "让一号镜面指向上层中继"
+
+msgid "JOURNEY_04_2_RADIO0"
+msgstr "灯塔：上层镜面收到光束。把第二面镜子对准棱镜接收点。"
+
+msgid "JOURNEY_04_2_TASK1"
+msgstr "让二号镜面对准棱镜接收点"
+
+msgid "JOURNEY_04_2_RADIO1"
+msgstr "司衡：棱镜已得电。继续校准棱镜，打开档案通路。"
+
+msgid "JOURNEY_04_2_TASK2"
+msgstr "读取原始合约"
+
+msgid "JOURNEY_04_2_RADIO2"
+msgstr "林远：公司改写了我们的债务，只为了让所有人留在殖民地。"
+
+msgid "JOURNEY_04_4"
+msgstr "向地球呼叫"
+
+msgid "JOURNEY_04_4_INTRO"
+msgstr "司衡：档案安全了。你可以在已验证的记录上附一段个人留言。"
+
+msgid "JOURNEY_04_4_TASK0"
+msgstr "验证并备份封锁证据"
+
+msgid "JOURNEY_04_4_RADIO0"
+msgstr "灯塔：你可以问候祖母想念的故乡，也可以替殖民地的人们发出呼叫。"
+
+msgid "JOURNEY_04_4_TASK1"
+msgstr "发送证据和留言"
+
+msgid "JOURNEY_04_4_RADIO1"
+msgstr "地球联络台：我们收到了你祖母的故事。我们会在这里等你。"
+
+msgid "JOURNEY_05_2"
+msgstr "没说完的话"
+
+msgid "JOURNEY_05_2_INTRO"
+msgstr "林岚：你还留着她的表。我以前每次上工前都会看一眼。"
+
+msgid "JOURNEY_05_2_TASK0"
+msgstr "把祖母的机械表交还给林岚"
+
+msgid "JOURNEY_05_2_RADIO0"
+msgstr "林远：带上迫击模块，先清除巡逻队，再护送林岚到终端。"
+
+msgid "JOURNEY_05_2_TASK1"
+msgstr "在医务牢房出口与林岚会合"
+
+msgid "JOURNEY_05_2_RADIO1"
+msgstr "林岚：开牢区之前先检查运输船，它得装得下所有人。"
+
+msgid "JOURNEY_05_3"
+msgstr "一艘船装不下的人"
+
+msgid "JOURNEY_05_3_INTRO"
+msgstr "林岚：先测试引擎、确认舱体气密，再放人出来。"
+
+msgid "JOURNEY_05_3_TASK0"
+msgstr "测试运输船引擎"
+
+msgid "JOURNEY_05_3_RADIO0"
+msgstr "灯塔：主引擎可以运转。接下来检查气密。"
+
+msgid "JOURNEY_05_3_TASK1"
+msgstr "检查并密封乘员舱"
+
+msgid "JOURNEY_05_3_RADIO1"
+msgstr "林岚：气密正常。可以开启牢区通道了。"
+
+msgid "JOURNEY_05_3_TASK2"
+msgstr "打开四组人员的撤离通道"
+
+msgid "JOURNEY_05_3_RADIO2"
+msgstr "阿砾：装载通道接通了。继续给远端平台供电。"
+
+msgid "JOURNEY_06_1"
+msgstr "通行条件"
+
+msgid "JOURNEY_06_1_INTRO"
+msgstr "总督：交还囚犯，我就准许通行。林远：没有人会被送回去。"
+
+msgid "JOURNEY_06_1_TASK_ALT"
+msgstr "上层路线 · 接管通讯"
+
+msgid "JOURNEY_06_1_RADIO_ALT"
+msgstr "凯恩：通讯已接管。前方中继和撤离路线上的高位防御将停机。"
+
+msgid "JOURNEY_06_1_TASK0"
+msgstr "与船员商量并选择入口"
+
+msgid "JOURNEY_06_1_RADIO0"
+msgstr "凯恩：走上层先接管通讯，或走地面解除外围封锁。两条路都能到中继枢纽。"
+
+msgid "JOURNEY_06_1_TASK1"
+msgstr "地面路线 · 解除外围封锁"
+
+msgid "JOURNEY_06_1_RADIO1"
+msgstr "阿砾：外围封锁已解除。前方中继和撤离路线上的地面防御将停机。"
+
+msgid "JOURNEY_06_5"
+msgstr "最后一次接驳"
+
+msgid "JOURNEY_06_5_INTRO"
+msgstr "凯恩：工程甲板正在解体。三名放下武器的船员会加入获救人员，分成五组撤向接驳艇。"
+
+msgid "JOURNEY_06_5_TASK0"
+msgstr "开启撤离路线"
+
+msgid "JOURNEY_06_5_RADIO0"
+msgstr "凯恩：先给对接环供电，再启动接驳气闸。"
+
+msgid "JOURNEY_06_5_TASK1"
+msgstr "等船员赶到，再登上接驳艇"
+
+msgid "JOURNEY_06_5_RADIO1"
+msgstr "灯塔：运输船已通过。归燕号，轮到你们了。地球收到信号了。"
+
+msgid "JOURNEY_ROTATE"
+msgstr "按 E / X 转动镜面"
+
+msgid "JOURNEY_GROUPS"
+msgstr "已撤离 %d/%d"
+
+msgid "JOURNEY_ESCORT_WAIT"
+msgstr "等队友抵达"
+
+msgid "JOURNEY_SCANNER_ALARM"
+msgstr "扫描警报 · 巡逻机接近"
+
+msgid "JOURNEY_MESSAGE_A"
+msgstr "J / RB 切换留言 · 祖母"
+
+msgid "JOURNEY_MESSAGE_B"
+msgstr "J / RB 切换留言 · 殖民地"
+
+msgid "JOURNEY_EARTH_REPLY_B"
+msgstr "地球联络台：你们的留言收到了。我们将为各殖民地开放通讯。"
+
+msgid "JOURNEY_ROUTE_CHOICE"
+msgstr "上层通讯台关闭高位防御 · 地面控制台关闭低位防御"
+
+msgid "JOURNEY_CHILLED"
+msgstr "冻伤 · 移动减速"
+
+msgid "JOURNEY_ENEMY_GUARD"
+msgstr "公司保安 · 伏地躲开两发连射"
+
+msgid "JOURNEY_ENEMY_DIVER_DRONE"
+msgstr "俯冲无人机 · 离开标出的冲刺路线"
+
+msgid "JOURNEY_ENEMY_DEEP_DIVER"
+msgstr "深潮潜水警卫 · 看准弧形弹的落点"
+
+msgid "JOURNEY_ENEMY_PRESSURE_TURRET"
+msgstr "加压炮台 · 锁定后立刻移开"
+
+msgid "JOURNEY_ENEMY_CROSSFIRE_TURRET"
+msgstr "交叉火力炮台 · 射击炮座，低位炮台可趴下打"
+
+msgid "JOURNEY_ENEMY_SCATTER_PIRATE"
+msgstr "铁冠枪手 · 利用掩体躲开扇形弹幕"
+
+msgid "JOURNEY_ENEMY_BOARDING_RAIDER"
+msgstr "登舰突击手 · 跳过贴地冲撞"
+
+msgid "JOURNEY_ENEMY_FROST_GUARD"
+msgstr "低温守卫 · 在冻雾减速前撤出范围"
+
+msgid "JOURNEY_ENEMY_RELAY_POD"
+msgstr "中继无人机 · 趴过高位弹，跳过低位弹"
+
+msgid "JOURNEY_ENEMY_SHIELD_GUARD"
+msgstr "护盾守卫 · 绕到侧后方，或趁它放下盾牌时反击"
+
+msgid "JOURNEY_ARENA_01_4"
+msgstr "封锁钻机 · 跳过冲锋和滚回的钻齿，散热口亮蓝时开火"
+
+msgid "JOURNEY_ARENA_02_4"
+msgstr "断潮巨蛇 · 跳过火浪，趴躲激光"
+
+msgid "JOURNEY_ARENA_03_4"
+msgstr "双首机兵 · 留意两侧炮口"
+
+msgid "JOURNEY_ARENA_04_3"
+msgstr "档案防御 · 看清两次出招，等核心暴露"
+
+msgid "JOURNEY_ARENA_05_4"
+msgstr "熔冠骷髅 · 跳过火浪，在喷口之间移动"
+
+msgid "JOURNEY_ARENA_06_3"
+msgstr "裂门监察者 · 躲开标记范围，趁核心暴露时开火"
+
+msgid "COLOSSUS_HEAD"
+msgstr "第 %d 首 · %s"
+
+msgid "COLOSSUS_FIRE"
+msgstr "贴地喷焰 · 跳过火浪"
+
+msgid "COLOSSUS_LASER"
+msgstr "全场高位激光 · 趴下"
+
+msgid "COLOSSUS_FROST"
+msgstr "寒霜喷射 · 趴下或退开"
+
+msgid "COLOSSUS_MORTAR"
+msgstr "双重迫击 · 金圈先落，蓝圈后落"
+
+msgid "COLOSSUS_ARC"
+msgstr "电弧贯击 · 离开标记圈"
+
+msgid "COLOSSUS_WAVE"
+msgstr "双向熔浪 · 等浪头靠近再跳"
+
+msgid "COLOSSUS_EMBERS"
+msgstr "连环火柱 · 站到喷口之间"
+
+msgid "COLOSSUS_RAM"
+msgstr "重锤砸地 · 离开落点或跳过"
+
+msgid "COLOSSUS_SHARDS"
+msgstr "高低交错的弹片 · 从两道弹幕之间通过"
+
+msgid "JOURNEY_BOSS_DOWN"
+msgstr "首领已停机 · 完成剩余机关"
+
+msgid "JOURNEY_ARCHIVE_OPEN"
+msgstr "核心暴露 · 现在开火"
+
+
+msgid "JOURNEY_SKULL_OPEN"
+msgstr "熔炉核心暴露 · 现在开火"
+
+
+msgid "JOURNEY_ARCHIVE_LOW"
+msgstr "低位扫描 · 跳过激光"
+
+msgid "JOURNEY_DEFEAT_CORE"
+msgstr "击败首领后继续"
+
+msgid "GEAR_PULSE"
+msgstr "脉冲"
+
+msgid "GEAR_SCATTER"
+msgstr "散射"
+
+msgid "GEAR_RAIL"
+msgstr "磁轨"
+
+msgid "GEAR_EMP"
+msgstr "电磁脉冲"
+
+msgid "GEAR_MORTAR"
+msgstr "迫击"
+
+msgid "GEAR_UNLOCKED"
+msgstr "已取得%s模块 · 按 %d 装备"
+
+msgid "JOURNEY_DEFENDERS_LEFT"
+msgstr "清除标记的守军 · 剩余 %d 个"
+
+msgid "JOURNEY_DEFENDERS_BLOCK"
+msgstr "先清除标记的守军"
+
+msgid "JOURNEY_ENEMY_TORPEDO_DRONE"
+msgstr "鱼雷无人机 · 跳过贴地鱼雷"
+
+msgid "JOURNEY_ENEMY_RAIL_GUNNER"
+msgstr "磁轨炮兵 · 趴下躲开蓄能线"
+
+msgid "JOURNEY_ENEMY_PRISM_SENTRY"
+msgstr "棱镜哨机 · 留意分叉的三条弹道"
+
+msgid "JOURNEY_ENEMY_REPAIR_CRAWLER"
+msgstr "维修爬机 · 优先击毁它，阻止敌军维修"
+
+msgid "JOURNEY_ENEMY_RIFT_LANCER"
+msgstr "裂隙轰击机 · 在落雷前离开标记"
+
+msgid "JOURNEY_ARCHIVE_WAVE"
+msgstr "底轨巡猎 · 顺着箭头判断方向，跳过移动扫描"
+
+msgid "JOURNEY_ARCHIVE_PRISM"
+msgstr "棱镜扫射 · 小心中束在甲板上折返"
+
+msgid "JOURNEY_ARCHIVE_LOCKDOWN"
+msgstr "移动棱镜阵列 · 跟着两道光柱之间的空隙"
+
+msgid "JOURNEY_ARCHIVE_CASCADE"
+msgstr "交错落雷 · 两侧先落，中央后落"
+
+msgid "COLOSSUS_UNDERTOW"
+msgstr "水压弹 · 看清水泡的弧线再起跳"
+
+msgid "COLOSSUS_RIFT"
+msgstr "两轮交错电闸 · 高闸下蹲，低闸跳过"
+
+msgid "JOURNEY_DRILL_CUTTERS"
+msgstr "高位双钻齿 · 趴下躲过两发"
+
+msgid "JOURNEY_DRILL_VENTS"
+msgstr "地裂火柱 · 看地面预热的位置，避开喷口"
+
+msgid "JOURNEY_DRILL_OVERDRIVE"
+msgstr "过载冲锋 · 长按跳跃，越过连续震波"
+
+msgid "JOURNEY_TIDEMAW_BACKWASH"
+msgstr "高位激光熄灭 · 起身跳过贴地回潮"
+
+msgid "EPILOGUE_ARRIVE"
+msgstr "船队抵达太阳系。镜城的信比他们先到，地球的巡航船已经在等候。"
+
+msgid "EPILOGUE_SETTLE"
+msgstr "体检、安置、适应新的重力。林岚用了很久才习惯房门可以从里面打开。"
+
+msgid "EPILOGUE_FIRST_SEA"
+msgstr "几周后，林远第一次来到海边。浪涌到脚下，他下意识地后退了一步。"
+
+msgid "EPILOGUE_SISTER"
+msgstr "阿砾笑出了声，随即举起通讯器，把这一片海拍给留在 X—17 的妹妹。"
+
+msgid "EPILOGUE_SUMI"
+msgstr "苏弥加入生态修复项目，把能帮助澜星恢复水域的资料整理出来。"
+
+msgid "EPILOGUE_KAEN"
+msgstr "凯恩向调查人员交出航行记录，其中也有他曾执行过的命令。"
+
+msgid "EPILOGUE_SEEDS"
+msgstr "祖母保存的种子已经不能发芽了。林远握着种子盒，在海边坐了很久。"
+
+msgid "EPILOGUE_SAPLING"
+msgstr "林岚从苗圃带来一株小树。他们在恢复植被的海岸上种下它。"
+
+msgid "EPILOGUE_MARKER"
+msgstr "他们把旧种子埋在树旁。牌子留着祖母的名字、出生年月，还有她住了一辈子的 X—17。"
+
+msgid "EPILOGUE_YEAR"
+msgstr "一年后，海岸上的小树长高了一点。出发前，林远又来看它。"
+
+msgid "EPILOGUE_RETURN_PLAN"
+msgstr "新的返航船队将送去药品、净水部件和通讯设备，并接回愿意离开的人。归燕号也在其中。"
+
+msgid "EPILOGUE_BEACON"
+msgstr "灯塔：归燕号，你的左侧散热板仍有异常振动。建议起航前检查。"
+
+msgid "EPILOGUE_ALI"
+msgstr "阿砾：都隔这么远了，还管我们修船。"
+
+msgid "EPILOGUE_LIN"
+msgstr "林远：收到，灯塔。修好就出发。"
+
+msgid "EPILOGUE_LAST_LINE"
+msgstr "这一次，他们知道回来的路。"
+
+msgid "EPILOGUE_DASH_WARNING"
+msgstr "左侧散热板 · 异常振动"
+
+msgid "EPILOGUE_DASH_ACK"
+msgstr "已收到检查建议"
+
+msgid "EPILOGUE_SHOT_ARRIVAL"
+msgstr "太阳系边缘"
+
+msgid "EPILOGUE_SHOT_SHORE"
+msgstr "初见海岸"
+
+msgid "EPILOGUE_SHOT_RELIEF"
+msgstr "救援站"
+
+msgid "EPILOGUE_SHOT_PLANTING"
+msgstr "海岸上的小树"
+
+msgid "EPILOGUE_SHOT_YEAR"
+msgstr "一年后"
+
+msgid "EPILOGUE_SHOT_SWALLOW"
+msgstr "归燕号驾驶舱"
+
+msgid "EPILOGUE_SKIP"
+msgstr "跳过尾声 · Esc"
+
+msgid "JOURNEY_02_1A_TITLE"
+msgstr "潮闸检修廊"
+
+msgid "JOURNEY_02_1A_INTRO"
+msgstr "苏弥：旧城还没断水。按进水、回流、溢流的顺序隔离，不然停泵会淹到住户。"
+
+msgid "JOURNEY_02_1A_TASK1"
+msgstr "开启检修闸"
+
+msgid "JOURNEY_02_1A_RADIO1"
+msgstr "苏弥：第一道喷口还在排水。看预警灯，再过断桥。"
+
+msgid "JOURNEY_02_1A_TASK2"
+msgstr "隔离回流管"
+
+msgid "JOURNEY_02_1A_RADIO2"
+msgstr "苏弥：回流管稳住了。沿管线去泵台，看看升降浮台和下层踏面。"
+
+msgid "JOURNEY_02_1A_TASK3"
+msgstr "在泵台决定潮闸压力"
+
+msgid "JOURNEY_02_1A_RADIO3"
+msgstr "苏弥：潮闸已经能开。把溢流导回公共蓄水池。"
+
+msgid "JOURNEY_02_1A_TASK4"
+msgstr "重接公共蓄水池"
+
+msgid "JOURNEY_02_1A_RADIO4"
+msgstr "苏弥：水留给旧城。前面的坡道能下到旧街区。"
+
+msgid "JOURNEY_02_3A_TITLE"
+msgstr "海床泵房"
+
+msgid "JOURNEY_02_3A_INTRO"
+msgstr "苏弥：作业井的管路埋在海床下面。先把备用泵接上，我们才有自己的控压回路。"
+
+msgid "JOURNEY_02_3A_TASK1"
+msgstr "接上备用泵"
+
+msgid "JOURNEY_02_3A_RADIO1"
+msgstr "苏弥：泵转起来了。深潮商的鱼雷机从桩间出来了。"
+
+msgid "JOURNEY_02_3A_TASK2"
+msgstr "切换高位止回阀"
+
+msgid "JOURNEY_02_3A_RADIO2"
+msgstr "苏弥：止回阀锁住了，维护板已落下。过桥接探头，前半段已保存。"
+
+msgid "JOURNEY_02_3A_TASK3"
+msgstr "接通水位探头"
+
+msgid "JOURNEY_02_3A_RADIO3"
+msgstr "苏弥：已经读到井底压力。再做一次应急导流。"
+
+msgid "JOURNEY_02_3A_TASK4"
+msgstr "将泵房切到应急回路"
+
+msgid "JOURNEY_02_3A_RADIO4"
+msgstr "苏弥：这条备用回路能撑住。现在去深潮井。"
+
+msgid "JOURNEY_03_1A_TITLE"
+msgstr "捕获锚走廊"
+
+msgid "JOURNEY_03_1A_INTRO"
+msgstr "凯恩：旗舰的三个锚还挂在归燕号外壳上。顺着电缆走，我在船上撑住偏航。"
+
+msgid "JOURNEY_03_1A_TASK1"
+msgstr "切断近舱捕获锚"
+
+msgid "JOURNEY_03_1A_RADIO1"
+msgstr "凯恩：第一根脱开了。当心另一侧的轨道炮兵。"
+
+msgid "JOURNEY_03_1A_TASK2"
+msgstr "切换中轴绞盘方向"
+
+msgid "JOURNEY_03_1A_RADIO2"
+msgstr "凯恩：我能松开第二根绳。去切断最外侧绞盘的急停。"
+
+msgid "JOURNEY_03_1A_TASK3"
+msgstr "关闭外锚绞盘"
+
+msgid "JOURNEY_03_1A_RADIO3"
+msgstr "凯恩：绳放松了。跳过缺口，把归燕号的拖缆拔出来。"
+
+msgid "JOURNEY_03_1A_TASK4"
+msgstr "拔除最后一根拖缆"
+
+msgid "JOURNEY_03_1A_RADIO4"
+msgstr "凯恩：船能移动了。通往残骸船坞的气闸在右边。"
+
+msgid "JOURNEY_03_3A_TITLE"
+msgstr "囚舱移送架"
+
+msgid "JOURNEY_03_3A_INTRO"
+msgstr "凯恩：先在标记舱里试试磁靴。出舱后趴下，可以避开备用扫描器。"
+
+msgid "JOURNEY_03_3A_TASK1"
+msgstr "关闭移送架扫描器"
+
+msgid "JOURNEY_03_3A_RADIO1"
+msgstr "凯恩：监控停了。高处控制器里有囚舱的编号和停靠点。"
+
+msgid "JOURNEY_03_3A_TASK2"
+msgstr "抄录囚舱编号与停靠位置"
+
+msgid "JOURNEY_03_3A_RADIO2"
+msgstr "凯恩：对上了。把移送舱换到人工轨道，别让它往旗舰方向滑。"
+
+msgid "JOURNEY_03_3A_TASK3"
+msgstr "切到人工移送轨道"
+
+msgid "JOURNEY_03_3A_RADIO3"
+msgstr "凯恩：防务组堵在最后的锁扣前。我把囚舱留在你身后。"
+
+msgid "JOURNEY_03_3A_TASK4"
+msgstr "固定移送架末端锁扣"
+
+msgid "JOURNEY_03_3A_RADIO4"
+msgstr "凯恩：囚舱已脱离旗舰控制。去磁力吊轨，我接应下一批。"
+
+msgid "JOURNEY_04_1A_TITLE"
+msgstr "殖民船名录"
+
+msgid "JOURNEY_04_1A_INTRO"
+msgstr "灯塔：旅馆的磁卡能打开船籍室。找一下第一批离港的客运船，它们或许保留着地球航线。"
+
+msgid "JOURNEY_04_1A_TASK1"
+msgstr "用旅馆磁卡打开船籍室"
+
+msgid "JOURNEY_04_1A_RADIO1"
+msgstr "灯塔：权限已恢复。上层巷道有一台还在运行的索引器。"
+
+msgid "JOURNEY_04_1A_TASK2"
+msgstr "读取首批客轮索引"
+
+msgid "JOURNEY_04_1A_RADIO2"
+msgstr "灯塔：有几条航线只剩校验值。去另一侧核对纸本备份。"
+
+msgid "JOURNEY_04_1A_TASK3"
+msgstr "比对纸本备份与航线校验值"
+
+msgid "JOURNEY_04_1A_RADIO3"
+msgstr "灯塔：名单对上了。防卫机已经把我们记为闯入者。"
+
+msgid "JOURNEY_04_1A_TASK4"
+msgstr "保存完整的旅客与航线名录"
+
+msgid "JOURNEY_04_1A_RADIO4"
+msgstr "灯塔：档案已保存。现在知道该查哪一批合约了。"
+
+msgid "JOURNEY_04_2A_TITLE"
+msgstr "档案冷备库"
+
+msgid "JOURNEY_04_2A_INTRO"
+msgstr "灯塔：原件存放在断电库。按导引线转动三面反射镜，让光路跨过损坏的节点。"
+
+msgid "JOURNEY_04_2A_TASK1"
+msgstr "将第一面镜转向上层"
+
+msgid "JOURNEY_04_2A_RADIO1"
+msgstr "灯塔：第一面棱镜已对准。搭光桥去上层校准第二面。"
+
+msgid "JOURNEY_04_2A_TASK2"
+msgstr "将第二面镜转向下层"
+
+msgid "JOURNEY_04_2A_RADIO2"
+msgstr "灯塔：光已下行。库里的棱镜守卫开始巡逻。"
+
+msgid "JOURNEY_04_2A_TASK3"
+msgstr "将第三面镜转向接收器"
+
+msgid "JOURNEY_04_2A_RADIO3"
+msgstr "灯塔：接收器已经亮了。核对原始命令的签名。"
+
+msgid "JOURNEY_04_2A_TASK4"
+msgstr "核对备份的原始签名"
+
+msgid "JOURNEY_04_2A_RADIO4"
+msgstr "灯塔：签名真实。我们可以当面问司衡了。"
+
+msgid "JOURNEY_05_1A_TITLE"
+msgstr "供热管廊"
+
+msgid "JOURNEY_05_1A_INTRO"
+msgstr "林岚：每隔一段都有维修人员的取暖点。先让管廊暖起来，医务门之后才能打开。"
+
+msgid "JOURNEY_05_1A_TASK1"
+msgstr "接通供热总线"
+
+msgid "JOURNEY_05_1A_RADIO1"
+msgstr "林岚：能听见管道了。走上层，到分区热交换器。"
+
+msgid "JOURNEY_05_1A_TASK2"
+msgstr "调整分区热交换器"
+
+msgid "JOURNEY_05_1A_RADIO2"
+msgstr "林岚：这一段热量稳定。过裂口后，先找靠墙的热源。"
+
+msgid "JOURNEY_05_1A_TASK3"
+msgstr "重启医务区供暖"
+
+msgid "JOURNEY_05_1A_RADIO3"
+msgstr "林岚：医务区正在回温。守卫机来了，别让维修爬机给它们补甲。"
+
+msgid "JOURNEY_05_1A_TASK4"
+msgstr "打开医务区隔热门"
+
+msgid "JOURNEY_05_1A_RADIO4"
+msgstr "林岚：门开了。里面有人在等你。"
+
+msgid "JOURNEY_05_3A_TITLE"
+msgstr "运输船外勤甲板"
+
+msgid "JOURNEY_05_3A_INTRO"
+msgstr "林岚：运输船能飞了。还有三组被隔在外勤甲板。先确认舱门气密，再叫他们出来。"
+
+msgid "JOURNEY_05_3A_TASK1"
+msgstr "开启外勤气闸检修口"
+
+msgid "JOURNEY_05_3A_RADIO1"
+msgstr "林岚：进到了内侧。上层有气密检测回路，先接过去。"
+
+msgid "JOURNEY_05_3A_TASK2"
+msgstr "校验外勤舱的压力传感器"
+
+msgid "JOURNEY_05_3A_RADIO2"
+msgstr "林岚：压力安全。去接通广播，告诉剩下的人走哪条路。"
+
+msgid "JOURNEY_05_3A_TASK3"
+msgstr "通知三组人员撤离"
+
+msgid "JOURNEY_05_3A_RADIO3"
+msgstr "林岚：他们出来了。守住登船通道，等所有人到齐。"
+
+msgid "JOURNEY_05_3A_TASK4"
+msgstr "确认三组人员全部登船"
+
+msgid "JOURNEY_05_3A_RADIO4"
+msgstr "林岚：这批人员已登船。接下来还得取回稳定晶体。"
+
+msgid "JOURNEY_06_3A_TITLE"
+msgstr "销毁阵列供能廊"
+
+msgid "JOURNEY_06_3A_INTRO"
+msgstr "灯塔：阵列还有三条外部供能线。断开这里的线路，才能从检修端进入旗舰工程区。"
+
+msgid "JOURNEY_06_3A_TASK1"
+msgstr "切断一号供能线"
+
+msgid "JOURNEY_06_3A_RADIO1"
+msgstr "灯塔：一号已断。二号隔离器在上层，地面仍有警戒火力。"
+
+msgid "JOURNEY_06_3A_TASK2"
+msgstr "切断二号供能线"
+
+msgid "JOURNEY_06_3A_RADIO2"
+msgstr "灯塔：后面断了一段甲板。跑跳过去找独立断路器。"
+
+msgid "JOURNEY_06_3A_TASK3"
+msgstr "切断三号供能线"
+
+msgid "JOURNEY_06_3A_RADIO3"
+msgstr "灯塔：外部供能已切断。舰内警备正在向工程入口集中。"
+
+msgid "JOURNEY_06_3A_TASK4"
+msgstr "把旁路坐标发给凯恩"
+
+msgid "JOURNEY_06_3A_RADIO4"
+msgstr "凯恩：收到。我会把接驳艇停到标定的位置。"
+
+msgid "JOURNEY_06_3A_TASK5"
+msgstr "解除工程区检修门联锁"
+
+msgid "JOURNEY_06_3A_RADIO5"
+msgstr "灯塔：检修门解锁，剩下的守军正在撤离。九首还在自动应战，进去以后盯住核心。"
+
+msgid "JOURNEY_ELITE_1"
+msgstr "精锐散射手 · 避开扇形弹幕"
+
+msgid "JOURNEY_ELITE_2"
+msgstr "精锐磁轨手 · 趴下躲开蓄力线"
+
+msgid "JOURNEY_ELITE_3"
+msgstr "精锐离子炮手 · 锁定后立刻移开"
+
+msgid "JOURNEY_ELITE_4"
+msgstr "精锐迫击炮手 · 离开标记区域"
+
+msgid "TRIP_DEPART"
+msgstr "离港"
+
+msgid "TRIP_ASCENT_STAGE"
+msgstr "驶离起航走廊"
+
+msgid "TRIP_CRUISE_STAGE"
+msgstr "深空巡航"
+
+msgid "TRIP_APPROACH_STAGE"
+msgstr "轨道接近"
+
+msgid "TRIP_DOCKING"
+msgstr "进港"
+
+msgid "TRIP_REACHED"
+msgstr "抵达"
+
+msgid "TRIP_ASCENT"
+msgstr "双发动机稳定，正在驶离起航走廊。"
+
+msgid "TRIP_CRUISE"
+msgstr "巡航推力稳定，归燕号正沿设定航路前进。"
+
+msgid "TRIP_APPROACH"
+msgstr "目的地进入视野，切换进场推力。"
+
+msgid "TRIP_ARRIVAL"
+msgstr "相对速度归零，进场完成。"
+
+msgid "JOURNEY_EXIT_PRESS"
+msgstr "按一下 E / X 进入下一区域"
+
+msgid "LIFT_EXIT_ASCEND"
+msgstr "按一下 E / X 乘梯上行 · %s"
+
+msgid "LIFT_EXIT_DESCEND"
+msgstr "按一下 E / X 乘梯下行 · %s"
+
+msgid "TIDE_FIXED_TREAD"
+msgstr "跳过固定踏板，留意喷口预警"
+
+msgid "JOURNEY_BOSS_ARMOR"
+msgstr "首领 · 装甲防护中"
+
+msgid "JOURNEY_BOSS_EXPOSED"
+msgstr "首领 · 可以开火"
+
+msgid "JOURNEY_BOSS_CHECKPOINT"
+msgstr "首领已击败 · 已保存检查点"
+
+msgid "JOURNEY_BOSS_RESTORED"
+msgstr "检查点已恢复 · 首领已击败"
+
+msgid "JOURNEY_BOSS_FINISH_CONTROL"
+msgstr "首领已击败，完成标记处的战后目标"
+
+msgid "SUPPLY_REPAIR_NOTICE"
+msgstr "战地急救 · 最多恢复 2 点生命"
+
+msgid "SUPPLY_CHARGE_COUNT"
+msgstr "过载射击 %d 次"
+
+msgid "JOURNEY_TUNE_WEAPON"
+msgstr "E / X · 强化%s（%d 个零件）"
+
+msgid "JOURNEY_TUNING_SAVED"
+msgstr "武器已强化 · 升级已保存"
+
+msgid "STAGE_MOVING_DECK"
+msgstr "等平台靠近时跳上去。"
+
+msgid "STAGE_LIGHT_BRIDGE"
+msgstr "等光桥成形后通过。"
+
+msgid "EXP_TASK_SIGNAL"
+msgstr "恢复求救中继"
+
+msgid "EXP_RADIO_SIGNAL"
+msgstr "凯恩：求救信标恢复了。小心上下两层的火力。"
+
+msgid "EXP_TASK_ANCHOR"
+msgstr "释放最后一组捕获锚"
+
+msgid "EXP_RADIO_ANCHOR"
+msgstr "凯恩：最后一组锚已释放。到救援泊位会合。"
+
+msgid "EXP_TASK_FLIGHT_LOG"
+msgstr "取回飞行记录器"
+
+msgid "EXP_RADIO_FLIGHT_LOG"
+msgstr "灯塔：记录里有一条穿过残骸的航线。"
+
+msgid "EXP_TASK_SALVAGE"
+msgstr "给残骸吊机供电"
+
+msgid "EXP_RADIO_SALVAGE"
+msgstr "灯塔：吊机已稳定。越过检修断口去拿记录器。"
+
+msgid "EXP_TASK_ROSTER"
+msgstr "取回囚舱名册"
+
+msgid "EXP_RADIO_ROSTER"
+msgstr "凯恩：名册和囚舱编号对上了。先打开移送轨的锁舱。"
+
+msgid "EXP_TASK_CELLS"
+msgstr "打开拘押区出口"
+
+msgid "EXP_RADIO_CELLS"
+msgstr "凯恩：去移送架的路通了，可以带大家撤离。"
+
+msgid "EXP_TASK_CELL_RAIL"
+msgstr "释放最后一节囚舱移送架"
+
+msgid "EXP_RADIO_CELL_RAIL"
+msgstr "凯恩：最后一节移送架启动了。去吊轨出口。"
+
+msgid "EXP_TASK_GUEST_BOOK"
+msgstr "读取旅馆住客登记簿"
+
+msgid "EXP_RADIO_GUEST_BOOK"
+msgstr "灯塔：登记簿里有殖民地编号。去屋顶验证。"
+
+msgid "EXP_TASK_HOTEL_ROOF"
+msgstr "在屋顶终端核验编号"
+
+msgid "EXP_RADIO_HOTEL_ROOF"
+msgstr "灯塔：编号已核验。档案升降口已开启。"
+
+msgid "EXP_TASK_PRISM"
+msgstr "让第三面棱镜对准接收器"
+
+msgid "EXP_RADIO_PRISM"
+msgstr "司衡：合约档案访问已恢复。缺口前可切换光路，给桥供能或停掉炮位，再去读取底稿。"
+
+msgid "EXP_TASK_BACKUP_EXIT"
+msgstr "打开冷备库移送升降口"
+
+msgid "EXP_RADIO_BACKUP_EXIT"
+msgstr "灯塔：备份完好，升降口通往司衡。"
+
+msgid "EXP_TASK_DISH"
+msgstr "启动屋顶通信天线"
+
+msgid "EXP_RADIO_DISH"
+msgstr "灯塔：天线已对准地球。前往中继台确认信号。"
+
+msgid "EXP_TASK_EARTH_SIGNAL"
+msgstr "在中继台确认地球信号"
+
+msgid "EXP_RADIO_EARTH_SIGNAL"
+msgstr "灯塔：信号已确认，地球收到了我们的位置。"
+
+msgid "EXP_TASK_OUTER_WALL"
+msgstr "恢复外墙伴热管"
+
+msgid "EXP_RADIO_OUTER_WALL"
+msgstr "林远：回流管开始升温了。越过冰隙去找医务室闸口。"
+
+msgid "EXP_TASK_INFIRMARY"
+msgstr "打开医务室通行口"
+
+msgid "EXP_RADIO_INFIRMARY"
+msgstr "林远：闸口打开了，林岚就在墙的另一侧。"
+
+msgid "EXP_TASK_THERMAL_GATE"
+msgstr "抵达最后一道保温气闸"
+
+msgid "EXP_RADIO_THERMAL_GATE"
+msgstr "林远：回程管廊能保住温度了。"
+
+msgid "EXP_TASK_SHELTER"
+msgstr "启动避风暖棚"
+
+msgid "EXP_RADIO_SHELTER"
+msgstr "林岚：暖棚通电了。清开去运输船的路。"
+
+msgid "EXP_TASK_RESCUE_ROUTE"
+msgstr "打开运输区通道"
+
+msgid "EXP_RADIO_RESCUE_ROUTE"
+msgstr "林岚：让暖风继续吹，我们把其他人带过来。"
+
+msgid "EXP_TASK_PAD_POWER"
+msgstr "恢复远端装载平台供电"
+
+msgid "EXP_RADIO_PAD_POWER"
+msgstr "阿砾：第二座装载平台通电了。清理登船通道。"
+
+msgid "EXP_TASK_BOARD_CREW"
+msgstr "打开第二道登船闸"
+
+msgid "EXP_RADIO_BOARD_CREW"
+msgstr "阿砾：四组人员正在去运输船。等大家都到再出发。"
+
+msgid "EXP_TASK_ACCESS"
+msgstr "解锁轨道检查甲板"
+
+msgid "EXP_RADIO_ACCESS"
+msgstr "灯塔：检查台已放行，把通行许可传给船队。"
+
+msgid "EXP_TASK_FLEET"
+msgstr "把通行许可发给船队"
+
+msgid "EXP_RADIO_FLEET"
+msgstr "灯塔：通行许可已发出。把证据送到外侧中继塔。"
+
+msgid "EXP_TASK_RELAY"
+msgstr "校准外侧证据中继"
+
+msgid "EXP_RADIO_RELAY"
+msgstr "林岚：中继已对准，检查点已保存。去确认接收机拿到了完整档案。"
+
+msgid "EXP_TASK_PROOF"
+msgstr "确认船队收到原始档案"
+
+msgid "EXP_RADIO_PROOF"
+msgstr "林岚：所有船都收到了未改动的档案。"
+
+msgid "EXP_TASK_ARRAY_EXIT"
+msgstr "切断最后一条紧急供能线"
+
+msgid "EXP_RADIO_ARRAY_EXIT"
+msgstr "灯塔：备用供电也断开了。前面就是九首销毁机的舱段。"
+
+msgid "EXP_TASK_SHUTTLE_POWER"
+msgstr "给接驳艇的对接环供电"
+
+msgid "EXP_RADIO_SHUTTLE_POWER"
+msgstr "凯恩：对接环通电了。跨过破损甲板去气闸。"
+
+msgid "EXP_TASK_DEPRESSURIZE"
+msgstr "启动接驳气闸并通知撤离组"
+
+msgid "EXP_RADIO_DEPRESSURIZE"
+msgstr "灯塔：五组人员正在登艇。舱压耗尽前继续前进。"
+
+msgid "JOURNEY_ARENA_ENTER"
+msgstr "向战斗区域前进"
+
+msgid "JOURNEY_TRACKED_STRIKE"
+msgstr "已锁定落点 · 离开标记区域"
+
+msgid "COLOSSUS_GEYSER"
+msgstr "深井喷涌 · 移入水柱间隙"
+
+msgid "COLOSSUS_RAKE"
+msgstr "下扫激光 · 伏低躲避"
+
+msgid "COLOSSUS_PINCER"
+msgstr "双首磁力墙 · 穿出夹击范围"
+
+msgid "COLOSSUS_RAILFAN"
+msgstr "双首磁轨扇射 · 留意高低弹道"
+
+msgid "REVIEW_PUMP_CHOICE"
+msgstr "交火中开泵：泄压走低路　·　先清守军：保压走高路"
+
+msgid "REVIEW_PUMP_HOLD"
+msgstr "按住 E / X 切断炮台供电并展开上层通路"
+
+msgid "REVIEW_PUMP_OPEN"
+msgstr "苏弥：供电线路已切断，上层通路已展开。留意还在巡逻的守军。"
+
+msgid "REVIEW_MIDPOINT_SAVED"
+msgstr "已保存中段检查点 · 吊篮已通电"
+
+msgid "REVIEW_MIDPOINT_RESTORED"
+msgstr "已恢复到吊篮前的中段检查点"
+
+msgid "REVIEW_EMP_SWITCH"
+msgstr "4 / 手柄方向键左右：切到电磁脉冲枪，打掉守卫护盾。"
+
+msgid "REVIEW_EMP_READY"
+msgstr "J / RB：用电磁脉冲枪击中守卫，趁护盾断开时反击。"
+
+msgid "REVIEW_EMP_SUCCESS"
+msgstr "已打断防御 · 趁护盾恢复前反击。"
+
+msgid "PULSE_BENCH_TITLE"
+msgstr "脉冲工具整备台"
+
+msgid "PULSE_BENCH_EFFECT"
+msgstr "提升共享基础火力 · 握把和枪口位置一致"
+
+msgid "PULSE_BENCH_NOW"
+msgstr "当前 · S%d"
+
+msgid "PULSE_BENCH_NEXT"
+msgstr "升级后 · S%d"
+
+msgid "PULSE_PROFILE_1"
+msgstr "短机匣 · 单路供能"
+
+msgid "PULSE_PROFILE_2"
+msgstr "散热翼 · 背包供能模块"
+
+msgid "PULSE_PROFILE_3"
+msgstr "加固机匣 · 双电源"
+
+msgid "PULSE_BENCH_COST"
+msgstr "升级需要 %d 零件    ·    当前持有 %d"
+
+msgid "PULSE_BENCH_POOR"
+msgstr "零件不足 · 需要 %d，当前持有 %d"
+
+msgid "PULSE_BENCH_FIRE"
+msgstr "开火演示 · J / RB"
+
+msgid "PULSE_BENCH_CLOSE"
+msgstr "返回 · Esc / B"
+
+msgid "PULSE_BENCH_CONFIRM"
+msgstr "购买 · E / X"
+
+msgid "PULSE_BENCH_OPEN"
+msgstr "E / X · 查看脉冲工具升级"
+
+msgid "PULSE_UPGRADED"
+msgstr "脉冲工具与背包供能已升级。检查点已更新。"
+
+msgid "PULSE_CARGO_LINK"
+msgstr "阿砾：从吊轨跳到两座货台。瞄准上层供电盒切断火力，或从货台向上打炮。"
+
+msgid "PULSE_RELAY_OFF"
+msgstr "货运炮台已断电，上层甲板可以通过。"
+
+msgid "JOURNEY_ENEMY_CARGO_TURRET"
+msgstr "货运炮台 · 离开瞄准线，或打掉供电盒"
+
+msgid "PULSE_VENT_HOLD"
+msgstr "按住 E / X 切断炮台供电，并为下路卸压"
+
+msgid "PULSE_KEEP_PRESSURE"
+msgstr "按住 E / X 开闸，为上层浮台供压"
+
+msgid "PULSE_TIDE_VENTED"
+msgstr "苏弥：炮台断电，喷口停了。沿下层亮边踏面跳到蓄水池岸。"
+
+msgid "PULSE_TIDE_POWERED"
+msgstr "苏弥：上浮台，升起后跳上高栈道。等头顶喷流停了再过。"
+
+msgid "PULSE_SALVAGE_CROSSING"
+msgstr "搭吊篮到轨道末端，再冲刺跳过两块检修板。"
+
+msgid "STAGE_CHECKPOINT_SAVED"
+msgstr "已保存本段检查点"
+
+msgid "STAGE_CHECKPOINT_RESUME"
+msgstr "已恢复本段检查点"
+
+msgid "LIGHT_USE_BRIDGE"
+msgstr "E / X · 把光束导向光桥"
+
+msgid "LIGHT_USE_SUPPRESSION"
+msgstr "E / X · 把光束导向炮位"
+
+msgid "LIGHT_ROUTE_READY"
+msgstr "灯塔：缺口前可以切换光路。选择给桥供能，或让对岸炮位停机。"
+
+msgid "LIGHT_BRIDGE_ACTIVE"
+msgstr "桥已供能。熄灭前会闪橙灯，留意落脚位置。"
+
+msgid "LIGHT_SUPPRESSION_ACTIVE"
+msgstr "炮位已停机。等余弹飞过，再沿三块检修踏板跳到对岸。"
+
+msgid "CONVOY_REPAIR"
+msgstr "按住 E / X 重启暖炉车"
+
+msgid "CONVOY_WAIT"
+msgstr "等暖炉车抵达。若已停驶，击退维修车，或在车旁重启。"
+
+msgid "CONVOY_BLOCKED"
+msgstr "阿砾：暖炉车停了。打掉维修车，也可以跳上车重启。"
+
+msgid "CONVOY_RESUMED"
+msgstr "暖炉车已继续前进。守住登船通路。"
+
+msgid "HYDRA_RETREAT_OPEN"
+msgstr "后撤甲板已解锁。九首机冲锋时可以继续往后退。"
+
+msgid "PORT_TITLE"
+msgstr "检疫浮台"
+
+msgid "PORT_INTRO"
+msgstr "灯塔：地球已批准我们入港。有两台公司的追踪机跟着我们穿过了跃迁门。"
+
+msgid "PORT_SCAN"
+msgstr "扫描检疫甲板"
+
+msgid "PORT_SCAN_DONE"
+msgstr "灯塔：先击停外侧的追踪机，也可以从缺口这侧射断橙色供电盒。"
+
+msgid "PORT_OUTER"
+msgstr "击停追踪机，或射断它的供电盒"
+
+msgid "PORT_OUTER_DONE"
+msgstr "苏弥：外侧浮台已安全。前方还有追踪机在发信号。"
+
+msgid "PORT_SIGNAL"
+msgstr "射断信号锁，并击退余下的追踪机"
+
+msgid "PORT_SHOOT_LOCK"
+msgstr "对准黄色信号锁，按 J / RB 射击"
+
+msgid "PORT_AIM_LOCK"
+msgstr "按 J / RB 射击黄灯 · I / K 或右摇杆斜瞄"
+
+msgid "BOSS_VICTORY_NEXT"
+msgstr "首领已击败 · 按 E / X 前进"
+
+msgid "PORT_TRACKER_OFF"
+msgstr "追踪机已断电。现在可以打开外闸。"
+
+msgid "PORT_LOCK_OFF"
+msgstr "信号已切断。击退余下的追踪机。"
+
+msgid "PORT_SIGNAL_DONE"
+msgstr "灯塔：信号消失了。归燕号可以入港。"
+
+msgid "PORT_DOCK"
+msgstr "给归燕号开放泊位"
+
+msgid "PORT_DOCK_DONE"
+msgstr "苏弥：泊位已清空。我们到家了。"
+
+msgid "MODULE_BENCH_TITLE"
+msgstr "%s整备台"
+
+msgid "MODULE_BENCH_OPEN"
+msgstr "E / X · 查看武器升级"
+
+msgid "BENCH_SHOW_BASIC"
+msgstr "基础火力 · Shift / LB"
+
+msgid "BENCH_SHOW_TUNING"
+msgstr "专项强化 · Shift / LB"
+
+msgid "BENCH_TUNING_EFFECT"
+msgstr "专项强化 · 按 J / RB 对比实际效果"
+
+msgid "BENCH_ALREADY_TUNED"
+msgstr "已安装此模块的专项强化"
+
+msgid "BENCH_SCATTER_RANGE"
+msgstr "全威力射程 · %.0f"
+
+msgid "BENCH_RAIL_LIMIT"
+msgstr "穿透目标 · %d 个"
+
+msgid "BENCH_EMP_STUN"
+msgstr "瘫痪时间 · %.2f 秒"
+
+msgid "BENCH_MORTAR_RADIUS"
+msgstr "爆炸半径 · %.0f"
+
+msgid "BENCH_PELLET_DAMAGE"
+msgstr "近距离每发散弹伤害 · %d"
+
+msgid "BENCH_DAMAGE"
+msgstr "每发基础伤害 · %d"
+
+msgid "BENCH_PULSE_DAMAGE_HITS"
+msgstr "每击 %d · 击破 %d 次"
+
+msgid "BENCH_PULSE_TARGET"
+msgstr "同靶 · 01-2 保安 · %d HP · 无过载"
+
+msgid "BENCH_PULSE_SHARED"
+msgstr "共享基础火力 · 适用于全部武器"
+
+msgid "REVIEW_CONVOY_RUNNING"
+msgstr "运行"
+
+msgid "REVIEW_CONVOY_STOPPED"
+msgstr "停驶"
+
+msgid "REVIEW_LAST_GROUP"
+msgstr "最后一组 →"
+
+msgid "GEAR_LOW_GRAVITY"
+msgstr "0.58 G · 磁靴"
+
+msgid "GEAR_BUFFER_READY"
+msgstr "缓冲已就绪"
+
+msgid "GEAR_BUFFER_SPENT"
+msgstr "缓冲已消耗"
+
+msgid "GEAR_BUFFER_INSTALL"
+msgstr "E / X · 安装缓冲电容"
+
+msgid "GEAR_BUFFER_INSTALLED"
+msgstr "缓冲电容已安装。可抵消 1 点伤害，在检查点补充。"
+
+msgid "GEAR_BUFFER_HIT"
+msgstr "缓冲电容已抵消 1 点伤害，到检查点后可补充。"
+
+msgid "ROUTE_UPLINK_ACTIVE"
+msgstr "高位防御已停机"
+
+msgid "ROUTE_PERIMETER_ACTIVE"
+msgstr "地面防御已停机"
+
+msgid "TWIN_ARM_LEFT_OFF"
+msgstr "左臂已损坏。左侧砸击和夹击已停止。"
+
+msgid "TWIN_ARM_RIGHT_OFF"
+msgstr "右臂已损坏。右侧砸击和夹击已停止。"
+
+msgid "MAGNET_LAND_FIRST"
+msgstr "先落稳在亮边货台上"
+
+msgid "MAGNET_NEXT_JUMP"
+msgstr "落稳后长按 空格 / 手柄 A，跳向对岸标记"
+
+msgid "TIDE_APPROACH_READY"
+msgstr "选择前已存档。交火中开泵可停炮和泄压，先清守军则给浮台保压。"
+
+msgid "TIDE_MERGE_LOW_RESUME"
+msgstr "已恢复蓄水池岸检查点。潮闸已泄压，下层喷口关闭。"
+
+msgid "TIDE_MERGE_HIGH_RESUME"
+msgstr "已恢复蓄水池岸检查点。潮闸保压，升降浮台继续运行。"
+
+msgid "TIDE_HIGH_SIGN"
+msgstr "保压 · 升降浮台"
+
+msgid "TIDE_LOW_SIGN"
+msgstr "泄压 · 检修踏面"
+
+msgid "CONVOY_PREPARED"
+msgstr "暖车已靠泊，广播前已存档。启动广播后接应三组人员。"
+
+msgid "CONVOY_SHOOTING_SIGN"
+msgstr "射击踏板 · 阻车目标"
+
+msgid "CONVOY_CART_DOCKED"
+msgstr "已靠泊"
+
+msgid "EARLY_CARGO_CHOICE"
+msgstr "吊轨断电 ／ 地面击炮取零件"
+
+msgid "EARLY_DRILL_START"
+msgstr "按住 E / X · 断开入口供能线并开战"
+
+msgid "EARLY_DRILL_LOW"
+msgstr "低位检修湾 · 留意落点"
+
+msgid "EARLY_SCATTER_RANGE"
+msgstr "远处掩体用脉冲，靠近折角试散射"
+
+msgid "EARLY_SCATTER_TRIAL"
+msgstr "苏弥：先试一台鱼雷机。靠近能让更多散弹命中。"
+
+msgid "EARLY_SCATTER_FOLLOWUP"
+msgstr "苏弥：后面还有两台。留远用脉冲，或靠近试散射。"
+
+msgid "EARLY_SCHOOL"
+msgstr "玻璃外 · 旧城学校"
+
+msgid "EARLY_DRY_ROUTE"
+msgstr "旧城区 · 检修上层"
+
+msgid "EARLY_STOCK"
+msgstr "密封板库存 ／ 原始工单"
+
+msgid "EARLY_PUMP_BRIDGE"
+msgstr "苏弥：止回阀锁住了，维护板已落下。过桥接探头，前半段已保存。"
+
+msgid "EARLY_PUMP_STATUS"
+msgstr "应急回路 · %d / 4 段"
+
+msgid "EARLY_WATER_SEAL"
+msgstr "供水管线 · 等待封堵"
+
+msgid "EARLY_WATER_SEALED"
+msgstr "供水已封堵 · 水流渐息"
+
+msgid "MIDDLE_ANCHOR_BASKET"
+msgstr "吊篮 · 到轨道末端再跳"
+
+msgid "MIDDLE_ANCHOR_LOW"
+msgstr "检修板 · 冲刺跳向下一块"
+
+msgid "MIDDLE_ANCHOR_SAFE"
+msgstr "落地自动保存"
+
+msgid "MIDDLE_ROSTER_NAMES"
+msgstr "编号与姓名一一对应"
+
+msgid "MIDDLE_TWIN_TARGETS"
+msgstr "先断一臂，或直接打核心"
+
+msgid "MIDDLE_HOTEL_SHIP"
+msgstr "船号柜台 · 读取原始编号"
+
+msgid "MIDDLE_HOTEL_BOOK"
+msgstr "住客簿 · 核对同一编号"
+
+msgid "MIDDLE_INDEX"
+msgstr "客轮索引 · 航线尚未完整"
+
+msgid "MIDDLE_PAPER"
+msgstr "纸本备份 · 核对后保存"
+
+msgid "MIDDLE_ARCHIVE_PAIR"
+msgstr "两招结束，再看核心"
+
+msgid "MIDDLE_MESSAGE_HOME"
+msgstr "个人留言 · 祖母的故乡"
+
+msgid "MIDDLE_MESSAGE_PEOPLE"
+msgstr "个人留言 · 殖民地的呼叫"
+
+msgid "MIDDLE_MESSAGE_SENT"
+msgstr "证据与所选留言已发送"
+
+msgid "LATE_FLANK_ROUTE"
+msgstr "地面可走，跳台可换射位"
+
+msgid "LATE_SKULL_REHEARSAL"
+msgstr "熔浪贴地掠过，跳过前缘"
+
+msgid "LATE_ROUTE_PREVIEW"
+msgstr "观察：高位停机／地面停机"
+
+msgid "LATE_RIFT_PAIR"
+msgstr "两轮都要看：高闸蹲，低闸跳"
+
+msgid "LATE_RETREAT_OPEN"
+msgstr "后撤闸已开 · 左侧甲板可用"
+
+msgid "LATE_RETREAT_LOCK"
+msgstr "向左射断锁点，给自己留退路"
+
+msgid "LATE_PORT_SCAN"
+msgstr "01 检疫许可"
+
+msgid "LATE_PORT_SIGNAL"
+msgstr "02 追踪信号解除"
+
+msgid "LATE_PORT_BERTH"
+msgstr "03 泊位开放"
+
+msgid "LATE_FERRY_WAIT"
+msgstr "供热摆渡 · 登上后发车"
+
+msgid "LATE_FERRY_RUNNING"
+msgstr "供热摆渡 · 往返运行"
+
+msgid "MAGNET_FIRST_HOLD"
+msgstr "长按空格或手柄 A，跳上亮边货台"
+
+msgid "CROWN_GROUND_ROUTE"
+msgstr "地面路线 · 前方有电弧"
+
+msgid "DRILL_LOCATE_FEEDER"
+msgstr "找到入口供能杆"
+
+msgid "TIDE_PUMP_FROM_SIDE"
+msgstr "跳上检修台后操作控台"
+
+msgid "EXP_TASK_HARBOR_POWER"
+msgstr "抵达远端供能台"
+
+msgid "EXP_RADIO_HARBOR_POWER"
+msgstr "苏弥：供能台已识别潜水器。下一道潮闸可以进了。"
+
+msgid "EXP_TASK_REFINERY_RELEASE"
+msgstr "把维护日志带到远端气闸"
+
+msgid "EXP_RADIO_REFINERY_RELEASE"
+msgstr "苏弥：气闸核验完成，前面就是泵房。"
+ 
+msgid "EXTENSION_READY"
+msgstr "前方区段已开放 · 已保存近岸检查点"
+
+msgid "EXTENSION_RESTORED"
+msgstr "已恢复续段检查点"
+
+msgid "TIDEMAW_SECOND_GEYSER"
+msgstr "断潮巨蛇 · 两侧接着喷涌，移到已熄灭的水柱处"
+
+msgid "SALVAGE_FAR_SAVED"
+msgstr "已保存落地检查点"
+
+msgid "SALVAGE_FAR_RESTORED"
+msgstr "已恢复落地检查点"
+
+msgid "EVAC_SHUTTLE_READY"
+msgstr "船员已到齐，启动接驳终端"
+
+msgid "TITLE_START"
+msgstr "开始旅程"
+
+msgid "TITLE_BRAND"
+msgstr "归途"
+
+msgid "TITLE_SUBTITLE"
+msgstr "星海彼端"
+
+msgid "TITLE_CONTINUE"
+msgstr "继续旅程"
+
+msgid "TITLE_NEW"
+msgstr "新旅程"
+
+msgid "TITLE_COMPLETION"
+msgstr "查看结局"
+
+msgid "TITLE_COMPLETE"
+msgstr "旅程已完成"
+
+msgid "TITLE_CONTROLS"
+msgstr "操作说明"
+
+msgid "TITLE_CONTROLS_BODY"
+msgstr ""
+"移动  A/D 或方向键  ·  左摇杆\n"
+"冲刺  Shift  ·  LB\n"
+"跳跃  空格  ·  A\n"
+"射击  J  ·  RB    瞄准  I/K  ·  右摇杆\n"
+"交互  E  ·  X    匍匐  S  ·  B\n"
+"重试检查点  R  ·  Y"
+
+msgid "TITLE_QUIT"
+msgstr "退出游戏"
+
+msgid "TITLE_MENU"
+msgstr "主菜单"
+
+msgid "TITLE_NEW_CONFIRM"
+msgstr "从序章重新开始？当前进度将被替换，语言和音频设置会保留。"
+
+msgid "TITLE_SAVE_ERROR"
+msgstr "无法移走现有存档。请检查存档目录后重试。"

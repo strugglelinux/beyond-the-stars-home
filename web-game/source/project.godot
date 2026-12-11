@@ -1,0 +1,35 @@
+config_version=5
+
+[application]
+config/name="Go Home - Beyond the Stars (Web)"
+config/version="1.0"
+config/icon="res://art/dock_nine_icon.png"
+run/main_scene="res://title_screen.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1152
+window/size/window_height_override=648
+window/stretch/mode="canvas_items"
+
+[gui]
+theme/custom_font.web="res://art/web/NotoSansSC-UI.ttf"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.04, 0.06, 0.08, 1)
+
+textures/vram_compression/import_etc2_astc=true
+
+[autoload]
+Language="*res://language.gd"
+AudioSettings="*res://audio_settings.gd"
+LevelSelect="*res://level_select.gd"
+
+[internationalization]
+locale/fallback="en"
+locale/translations=PackedStringArray("res://i18n/en.po", "res://i18n/zh_CN.po")

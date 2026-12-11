@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Go Home · Beyond the Stars</title>
+  <style>
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html, body { margin: 0; min-height: 100%; background: #081119; color: #eaf3f4; }
+    body { font: 16px/1.55 system-ui, sans-serif; }
+    main { max-width: 1320px; margin: auto; padding: 18px 20px; }
+    header, footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    header, .page-controls { flex-wrap: wrap; }
+    .page-controls, #page-language-control { display: flex; align-items: center; gap: 10px; }
+    h1 { margin: 0; font-size: 21px; font-weight: 600; }
+    .subtle { color: #a4bcc5; font-size: 14px; }
+    #stage { position: relative; width: min(100%, calc((100dvh - 165px) * 1.7777778)); aspect-ratio: 16 / 9; margin: 15px auto; background: #0c1822; border: 1px solid #36515e; border-radius: 8px; overflow: hidden; }
+    #canvas { display: block; width: 100%; height: 100%; outline: none; }
+    #canvas:focus-visible { outline: 2px solid #b8eee1; outline-offset: -3px; }
+    #gate { position: absolute; inset: 0; display: grid; place-items: safe center; padding: 20px; overflow: auto; background: radial-gradient(ellipse at 90% 10%, #244352, #101e29 50%, #09131c); }
+    .panel { width: min(100%, 460px); text-align: center; }
+    #game-icon { width: 74px; height: 74px; border-radius: 17px; }
+    h2 { font-size: 27px; margin: 12px 0 8px; }
+    #status { margin: 8px 0 18px; color: #b8cfd4; }
+    button, select { border: 1px solid #5d7b86; border-radius: 6px; padding: 10px 16px; background: #172b35; color: #eaf3f4; font: inherit; cursor: pointer; }
+    button:hover { background: #27424d; }
+    button:focus-visible, select:focus-visible { outline: 3px solid #edfaff; outline-offset: 3px; }
+    button:disabled { opacity: .65; cursor: wait; }
+    #start-game, #retry-game { min-width: 180px; background: #a6e4d8; color: #10232b; font-weight: 650; }
+    #start-game:hover, #retry-game:hover { background: #c4f3e5; }
+    progress { display: block; width: 100%; height: 14px; accent-color: #a6e4d8; margin-top: 20px; }
+    #percentage { color: #a6e4d8; margin: 5px 0; }
+    #error-detail { max-height: 100px; overflow: auto; overflow-wrap: anywhere; color: #f4ba9e; text-align: left; font-size: 14px; }
+    #stage:fullscreen { width: 100vw; height: 100vh; aspect-ratio: auto; border: 0; border-radius: 0; display: grid; place-items: center; background: #000; }
+    #stage:fullscreen #canvas { width: min(100vw, 177.7778vh); height: min(100vh, 56.25vw); }
+    #fullscreen-button { white-space: nowrap; }
+    footer { align-items: flex-start; }
+    footer a, #local-preview { color: #a6e4d8; }
+    @media (max-width: 640px) { main { padding: 12px; } h1 { font-size: 17px; } header .subtle { display: none; } footer { flex-direction: column; gap: 6px; } h2 { font-size: 22px; } #game-icon { width: 48px; height: 48px; } #status { margin-bottom: 10px; } }
+    @media (max-height: 580px) {
+      #gate { padding: 10px 14px; }
+      #game-icon { width: 40px; height: 40px; border-radius: 10px; }
+      h2 { margin: 4px 0; font-size: 20px; }
+      #status, #error-detail { margin: 5px 0 8px; }
+      #start-game, #retry-game { padding: 6px 12px; }
+      progress { height: 10px; margin-top: 8px; }
+      #percentage { margin: 2px 0; }
+    }
+  </style>
+  $GODOT_HEAD_INCLUDE
+</head>
+<body>
+<main>
+  <header>
+    <h1 id="game-title" data-zh="归途：星海彼端">Go Home · Beyond the Stars</h1>
+    <div class="page-controls">
+      <label id="page-language-control">
+        <span class="subtle" data-zh="语言">Language</span>
+        <select id="page-language">
+          <option value="en">English</option>
+          <option value="zh_CN">简体中文</option>
+        </select>
+      </label>
+      <button id="fullscreen-button" type="button" hidden>Fullscreen</button>
+    </div>
+  </header>
+  <section id="stage" aria-label="Game viewport">
+    <canvas id="canvas" width="1280" height="720" tabindex="0" aria-label="Go Home game"></canvas>
+    <div id="gate"><div class="panel">
+      <img id="game-icon" alt="" hidden>
+      <h2 id="gate-title" data-zh="归途 · 星海彼端">Beyond the Stars</h2>
+      <p id="status" role="status" aria-live="polite">Desktop keyboard and mouse.</p>
+      <button id="start-game" type="button">Start game</button>
+      <progress id="loading-progress" max="100" aria-label="Loading progress" hidden></progress>
+      <p id="percentage" hidden></p>
+      <p id="error-detail" role="alert" hidden></p>
+      <button id="retry-game" type="button" data-zh="重试" hidden>Retry</button>
+      <a id="local-preview" href="http://127.0.0.1:8765/" data-zh="打开本地预览" hidden>Open local preview</a>
+    </div></div>
+  </section>
+  <footer>
+    <div class="subtle">
+      <div data-zh="桌面键鼠 · 移动 A/D / 方向键 · 跳跃 空格 · 射击 J · 交互 E">Desktop keyboard + mouse · Move A/D / arrows · Jump Space · Fire J · Interact E</div>
+      <div><span data-zh="配乐">Music</span> · <a href="https://audionautix.com/free-music/techno" target="_blank" rel="noopener">Tech Talk by Jason Shaw (Audionautix)</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></div>
+    </div>
+    <span class="subtle" data-zh="点击画面恢复操作 · Esc 退出全屏">Click the game to focus · Esc leaves fullscreen</span>
+  </footer>
+  <noscript>Enable JavaScript to play.</noscript>
+</main>
+<script src="$GODOT_URL"></script>
+<script>
+(() => {
+  'use strict';
+  const config = $GODOT_CONFIG;
+  const compressedWasmSize = 0;
+  let zh = false;
+  const text = (cn, en) => zh ? cn : en;
+  const canvas = document.getElementById('canvas');
+  const stage = document.getElementById('stage');
+  const gate = document.getElementById('gate');
+  const start = document.getElementById('start-game');
+  const retry = document.getElementById('retry-game');
+  const status = document.getElementById('status');
+  const progress = document.getElementById('loading-progress');
+  const percentage = document.getElementById('percentage');
+  const errorDetail = document.getElementById('error-detail');
+  const fullscreen = document.getElementById('fullscreen-button');
+  const gameTitle = document.getElementById('game-title');
+  const languageControl = document.getElementById('page-language-control');
+  const language = document.getElementById('page-language');
+  const labels = Array.from(document.querySelectorAll('[data-zh]'), element => [element, element.textContent]);
+  const languageKey = 'gohome-language';
+  const localFile = location.protocol === 'file:';
+  const downloadAttempts = 3;
+  const downloadTimeout = 30000;
+  let starting = false;
+  let running = false;
+  let canRetryDownload = false;
+  let statusMessage = ['桌面键盘与鼠标游玩。点击后开始加载游戏。', 'Desktop keyboard and mouse. Click to load the game.'];
+  const supportedLocale = locale => locale === 'en' || locale === 'zh_CN';
+
+  function setStatus(cn, en) {
+    statusMessage = [cn, en];
+    const message = text(cn, en);
+    if (status.textContent !== message) status.textContent = message;
+  }
+  function updateFullscreenLabel() {
+    fullscreen.textContent = document.fullscreenElement ? text('退出全屏', 'Exit fullscreen') : text('全屏', 'Fullscreen');
+  }
+  function updateLanguage(locale) {
+    zh = locale === 'zh_CN';
+    document.documentElement.lang = zh ? 'zh-CN' : 'en';
+    language.value = locale;
+    for (const [element, english] of labels) element.textContent = text(element.dataset.zh, english);
+    document.title = gameTitle.textContent;
+    status.textContent = text(...statusMessage);
+    start.textContent = starting ? text('正在加载…', 'Loading…') : text('开始游戏', 'Start game');
+    canvas.setAttribute('aria-label', text('归途游戏画面', 'Go Home game'));
+    stage.setAttribute('aria-label', text('游戏画面', 'Game viewport'));
+    progress.setAttribute('aria-label', text('加载进度', 'Loading progress'));
+    updateFullscreenLabel();
+  }
+
+  let savedLocale = '';
+  try {
+    const saved = localStorage.getItem(languageKey);
+    if (supportedLocale(saved)) savedLocale = saved;
+  } catch (_) {}
+  window.goHomeLanguage = {
+    selected: savedLocale,
+    setLocale(locale) {
+      if (!supportedLocale(locale)) return;
+      this.selected = locale;
+      try { localStorage.setItem(languageKey, locale); } catch (_) {}
+      updateLanguage(locale);
+    }
+  };
+  language.addEventListener('change', () => window.goHomeLanguage.setLocale(language.value));
+  updateLanguage(savedLocale || 'en');
+  const icon = document.getElementById('game-icon');
+  icon.onload = () => { icon.hidden = false; };
+  icon.src = `${config.executable}.apple-touch-icon.png`;
+
+  function showDownload(current, total) {
+    if (current <= 0 || total <= 0) return;
+    const value = Math.min(99, Math.max(1, Math.floor(current / total * 100)));
+    if (progress.value === value) return;
+    progress.value = value;
+    percentage.textContent = `${value}%`;
+    percentage.hidden = false;
+  }
+
+  function showStarting() {
+    progress.removeAttribute('value');
+    percentage.hidden = true;
+    setStatus('下载完成，正在启动游戏…', 'Download complete. Starting the game…');
+  }
+
+  class DownloadError extends Error {
+    constructor(path, detail, retryable = true) {
+      super(`${path} · ${detail}`);
+      this.detail = detail;
+      this.retryable = retryable;
+    }
+  }
+
+  async function fetchGameFile(path, signal, onBytes, onRetry, useResponse) {
+    for (let attempt = 1; ; attempt++) {
+      if (signal.aborted) throw signal.reason;
+      const controller = new AbortController();
+      const cancel = () => controller.abort(signal.reason);
+      let timer;
+      let timedOut = false;
+      const resetTimeout = () => {
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          timedOut = true;
+          controller.abort();
+        }, downloadTimeout);
+      };
+      signal.addEventListener('abort', cancel, { once: true });
+      resetTimeout();
+      try {
+        const response = await fetch(path, { signal: controller.signal, cache: attempt > 1 ? 'reload' : 'default' });
+        if (!response.ok) {
+          const code = response.status;
+          throw new DownloadError(path, `HTTP ${code}`, code === 408 || code === 429 || code >= 500);
+        }
+        if (!response.body) throw new DownloadError(path, 'Empty response');
+        const stream = response.body.pipeThrough(new TransformStream({
+          transform(chunk, target) {
+            resetTimeout();
+            onBytes(chunk);
+            target.enqueue(chunk);
+          },
+          flush() { clearTimeout(timer); },
+        }));
+        return await useResponse(stream);
+      } catch (error) {
+        if (signal.aborted) throw signal.reason;
+        const problem = error instanceof DownloadError ? error : new DownloadError(path,
+          timedOut ? text('下载超时', 'Download timed out') : (error.message || String(error)));
+        if (!problem.retryable || attempt >= downloadAttempts) throw problem;
+        onRetry(path, attempt + 1);
+      } finally {
+        clearTimeout(timer);
+        signal.removeEventListener('abort', cancel);
+        controller.abort();
+      }
+      await new Promise(resolve => setTimeout(resolve, 600 * attempt));
+    }
+  }
+
+  async function downloadGame(signal) {
+    const base = config.executable;
+    const wasm = `${base}.wasm`;
+    const pack = `${base}.pck`;
+    const packSize = config.fileSizes[pack];
+    const gameData = { size: packSize, bytes: 0, done: false };
+    const engineData = { size: compressedWasmSize, bytes: 0, done: false };
+    const update = () => {
+      if (gameData.done && engineData.done) {
+        showStarting();
+        return;
+      }
+      const retrying = gameData.retry || engineData.retry;
+      if (retrying) setStatus(...retrying);
+      else if (gameData.bytes || engineData.bytes) setStatus('正在下载游戏…', 'Downloading the game…');
+      showDownload(gameData.bytes + engineData.bytes, gameData.size + engineData.size);
+    };
+    const startFile = (path, state, useResponse, decodedSize = state.size) => {
+      let inputSize = 0;
+      const onBytes = chunk => {
+        if (!inputSize) {
+          inputSize = decodedSize !== state.size && chunk[0] === 0x1f ? state.size : decodedSize;
+          state.retry = null;
+        }
+        state.bytes = Math.min(state.size, state.bytes + chunk.byteLength * state.size / inputSize);
+        update();
+      };
+      const onRetry = (file, attempt) => {
+        inputSize = 0;
+        state.bytes = 0;
+        state.retry = [`正在重试 ${file}（${attempt}/${downloadAttempts}）…`, `Retrying ${file} (${attempt}/${downloadAttempts})…`];
+        if (!gameData.bytes && !engineData.bytes) {
+          progress.removeAttribute('value');
+          percentage.hidden = true;
+        }
+        update();
+      };
+      return fetchGameFile(path, signal, onBytes, onRetry, useResponse).then(data => {
+        state.bytes = state.size;
+        state.done = true;
+        update();
+        return data;
+      });
+    };
+    const downloadPack = () => startFile(pack, gameData, async body => {
+      const bytes = new Uint8Array(await new Response(body).arrayBuffer());
+      if (bytes.byteLength !== packSize || bytes[0] !== 0x47 || bytes[1] !== 0x44 || bytes[2] !== 0x50 || bytes[3] !== 0x43) {
+        throw new DownloadError(pack, text('资源包内容不完整或格式无效', 'Incomplete or invalid game pack'));
+      }
+      return bytes;
+    });
+    const compileResponse = path => async body => {
+      const reader = body.getReader();
+      const first = await reader.read();
+      if (first.done || !first.value.length) throw new DownloadError(path, 'Empty response');
+      // HTTP Content-Encoding may already have expanded the gzip file.
+      const gzip = first.value[0] === 0x1f;
+      if (gzip && typeof DecompressionStream !== 'function') {
+        await reader.cancel();
+        throw new DownloadError(path, text('浏览器无法解压引擎', 'Gzip decoding is unavailable'), false);
+      }
+      if (!gzip && first.value[0] !== 0x00) {
+        await reader.cancel();
+        throw new DownloadError(path, text('返回的引擎文件格式无效', 'Invalid engine response'), false);
+      }
+      let stream = new ReadableStream({
+        start(controller) { controller.enqueue(first.value); },
+        async pull(controller) {
+          const { value, done } = await reader.read();
+          if (done) controller.close();
+          else controller.enqueue(value);
+        },
+        cancel(reason) { return reader.cancel(reason); },
+      });
+      if (gzip) stream = stream.pipeThrough(new DecompressionStream('gzip'));
+      const response = new Response(stream, { headers: { 'Content-Type': 'application/wasm' } });
+      return typeof WebAssembly.compileStreaming === 'function'
+        ? WebAssembly.compileStreaming(response)
+        : WebAssembly.compile(await response.arrayBuffer());
+    };
+    const compileEngine = async () => {
+      const compressed = `${wasm}.gz`;
+      try {
+        return await startFile(compressed, engineData, compileResponse(compressed), config.fileSizes[wasm]);
+      } catch (error) {
+        if (signal.aborted) throw signal.reason;
+        engineData.bytes = 0;
+        engineData.size = config.fileSizes[wasm];
+        engineData.retry = [`正在尝试备用引擎 ${wasm}…`, `Trying the fallback engine ${wasm}…`];
+        update();
+        try {
+          return await startFile(wasm, engineData, compileResponse(wasm));
+        } catch (fallbackError) {
+          if (signal.aborted) throw signal.reason;
+          throw new DownloadError(compressed, `${error.detail} / ${fallbackError.message}`);
+        }
+      }
+    };
+    const [module, data] = await Promise.all([compileEngine(), downloadPack()]);
+    return { module, data, pack };
+  }
+
+  function failure(error) {
+    running = false;
+    starting = false;
+    canRetryDownload = error instanceof DownloadError;
+    gate.hidden = false;
+    start.hidden = true;
+    progress.hidden = true;
+    percentage.hidden = true;
+    if (canRetryDownload) setStatus('游戏文件下载失败，请重试。', 'A game file could not be downloaded. Please retry.');
+    else setStatus('游戏未能运行，请重试。', 'The game could not run. Please retry.');
+    languageControl.hidden = false;
+    language.disabled = false;
+    errorDetail.textContent = error && error.message ? error.message : String(error);
+    errorDetail.hidden = false;
+    retry.hidden = false;
+    retry.focus();
+  }
+  retry.addEventListener('click', () => {
+    if (canRetryDownload) launch();
+    else location.reload();
+  });
+  canvas.addEventListener('pointerdown', () => { if (running) canvas.focus({ preventScroll: true }); });
+  canvas.addEventListener('contextmenu', event => event.preventDefault());
+  canvas.addEventListener('webglcontextlost', () => failure(text('图形上下文已丢失。', 'The graphics context was lost.')));
+  async function launch() {
+    if (starting) return;
+    starting = true;
+    start.hidden = false;
+    start.disabled = true;
+    retry.hidden = true;
+    errorDetail.hidden = true;
+    language.disabled = true;
+    start.textContent = text('正在加载…', 'Loading…');
+    setStatus('正在连接，等待下载开始…', 'Connecting. Waiting for the download to start…');
+    progress.removeAttribute('value');
+    progress.hidden = false;
+    percentage.hidden = true;
+    const controller = new AbortController();
+    try {
+      if (typeof Engine === 'undefined') throw new Error(text('index.js 未加载，请检查网络。', 'index.js did not load. Check your connection.'));
+      const missing = Engine.getMissingFeatures({ threads: $GODOT_THREADS_ENABLED });
+      if (missing.length) throw new Error(text('浏览器缺少以下功能：', 'Browser features missing: ') + missing.join(', '));
+      const engine = new Engine(config);
+      const options = {
+        canvas, canvasResizePolicy: 0, focusCanvas: true,
+        onExit(code) {
+          if (code !== 0) { failure(new Error(`Game exit: ${code}`)); return; }
+          running = false;
+          gate.hidden = false;
+          start.hidden = true;
+          progress.hidden = true;
+          percentage.hidden = true;
+          setStatus('游戏已结束，可重新加载再次进入。', 'The game has closed. Reload to play again.');
+          languageControl.hidden = false;
+          language.disabled = false;
+          retry.hidden = false;
+          retry.focus();
+        }
+      };
+      if (compressedWasmSize) {
+        const { module, data, pack } = await downloadGame(controller.signal);
+        showStarting();
+        Engine.load(config.executable, 0, module);
+        await engine.preloadFile(data, pack);
+        await engine.start({ ...options, args: ['--main-pack', pack, ...config.args] });
+      } else {
+        await engine.startGame({ ...options, onProgress(current, total) {
+          if (current > 0) setStatus('正在下载游戏…', 'Downloading the game…');
+          showDownload(current, total);
+        } });
+      }
+      running = true;
+      gate.hidden = true;
+      languageControl.hidden = true;
+      document.title = gameTitle.textContent;
+      canvas.focus({ preventScroll: true });
+    } catch (error) {
+      controller.abort();
+      failure(error);
+    }
+  }
+  if (localFile) {
+    start.hidden = true;
+    document.getElementById('local-preview').hidden = false;
+    setStatus('浏览器会阻止直接从磁盘读取游戏文件。请通过本地 HTTP 预览或 Newgrounds 打开。',
+      'This browser blocks game downloads from disk. Open the local HTTP preview or the Newgrounds page.');
+  } else {
+    start.addEventListener('click', launch);
+  }
+  if (document.fullscreenEnabled && stage.requestFullscreen) {
+    fullscreen.hidden = false;
+    fullscreen.addEventListener('click', async () => {
+      try {
+        if (document.fullscreenElement) await document.exitFullscreen();
+        else await stage.requestFullscreen();
+        if (running) canvas.focus({ preventScroll: true });
+      } catch (_) { fullscreen.textContent = text('无法进入全屏', 'Fullscreen unavailable'); }
+    });
+    document.addEventListener('fullscreenchange', () => {
+      updateFullscreenLabel();
+      if (running) canvas.focus({ preventScroll: true });
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key !== 'Escape' || document.fullscreenElement !== stage) return;
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      document.exitFullscreen().catch(() => {});
+    }, true);
+  }
+})();
+</script>
+</body>
+</html>

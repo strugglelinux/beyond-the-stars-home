@@ -1,0 +1,2265 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "DOCK_TITLE"
+msgstr "Abandoned Dock Nine"
+
+msgid "DOCK_CHAPTER"
+msgstr "X—17   /   Chapter 1 · Ashes of Departure"
+
+msgid "LANGUAGE"
+msgstr "Language"
+
+msgid "GOAL_A"
+msgstr "Pick up the Pulse Tool and restore Power A."
+
+msgid "GOAL_B"
+msgstr "Disable the scout and restore Power B."
+
+msgid "GOAL_GATE"
+msgstr "Both circuits are online. Head to the gate controls."
+
+msgid "GOAL_BOARD"
+msgstr "Press E / X to board the Swallow"
+
+msgid "GOAL_DONE"
+msgstr "Aboard the Swallow"
+
+msgid "MARKER_A"
+msgstr "A / Upper Power"
+
+msgid "MARKER_B"
+msgstr "B / Auxiliary Power"
+
+msgid "MARKER_GATE"
+msgstr "Gate Controls"
+
+msgid "MARKER_BOARD"
+msgstr "Board the Swallow"
+
+msgid "CHECKPOINT"
+msgstr "Checkpoint %02d"
+
+msgid "CHECKPOINT_ENTRANCE"
+msgstr "Checkpoint · Dock entrance"
+
+msgid "CHECKPOINT_SAVED"
+msgstr "Checkpoint %02d · Saved"
+
+msgid "CHECKPOINT_SESSION"
+msgstr "Checkpoint %02d · This run only"
+
+msgid "NOTICE_ENTER"
+msgstr "Entered Dock Nine"
+
+msgid "NOTICE_LOAD"
+msgstr "Dock checkpoint loaded"
+
+msgid "NOTICE_FELL"
+msgstr "Fell into the pit · Checkpoint restored"
+
+msgid "NOTICE_RESTORE"
+msgstr "Restored to the last checkpoint"
+
+msgid "NOTICE_A"
+msgstr "Power A online. Follow the walkway to Circuit B."
+
+msgid "NOTICE_B"
+msgstr "Both circuits online. The gate controls are ready."
+
+msgid "NOTICE_GATE"
+msgstr "Gate open. The Swallow is in the berth ahead."
+
+msgid "NOTICE_SAVED"
+msgstr "Checkpoint %02d saved · Press R to restore"
+
+msgid "NOTICE_SESSION"
+msgstr "Checkpoint %02d active · Save unavailable"
+
+msgid "NOTICE_RESTART"
+msgstr "Restarted at the dock entrance"
+
+msgid "NOTICE_RESTART_ERROR"
+msgstr "Restarted · Previous save could not be removed"
+
+msgid "PROMPT_A"
+msgstr "Restore Power A"
+
+msgid "PROMPT_B"
+msgstr "Restore Power B"
+
+msgid "PROMPT_GATE"
+msgstr "Open the dock gate"
+
+msgid "PROMPT_BOARD"
+msgstr "Board the Swallow"
+
+msgid "INTERACT_HOLD"
+msgstr "Hold E / X · %s"
+
+msgid "INTERACT_PRESS"
+msgstr "Press E / X · %s"
+
+msgid "GATE_NO_POWER"
+msgstr "Gate offline · Restore Power A and B first"
+
+msgid "CONTROLS"
+msgstr "A/D Move   Shift Run   Space Jump   S Prone   J Fire   I/K Aim   L Lock aim   E Use   R Restore"
+
+msgid "BEACON"
+msgstr "Beacon  /  Ship Comms"
+
+msgid "RETURN_CHECKPOINT"
+msgstr "Return to Checkpoint"
+
+msgid "RESTART_DOCK"
+msgstr "Restart from Entrance"
+
+msgid "SKIP"
+msgstr "Skip  Esc"
+
+msgid "SHOT_DOCK"
+msgstr "X—17  /  Abandoned Dock Nine"
+
+msgid "LINE_BOARD"
+msgstr "Hatch sealed. Welcome aboard, technician."
+
+msgid "LINE_THRUST"
+msgstr "Auxiliary power online. Beginning low-speed thrust test."
+
+msgid "LINE_CORE"
+msgstr "Main thrusters nominal. No jump core detected."
+
+msgid "PULSE_PICKUP"
+msgstr "Pulse Tool · Walk up to collect"
+
+msgid "UPGRADE_BENCH"
+msgstr "Upgrade Bench"
+
+msgid "WEAPON_FOUND"
+msgstr "Pulse Tool collected · Hold J to fire"
+
+msgid "WEAPON_UPGRADED"
+msgstr "Pulse Tool upgraded to Mk %d"
+
+msgid "WEAPON_HUD"
+msgstr "Pulse S%d · Scrap %d"
+
+msgid "HEALTH_HUD"
+msgstr "Health %d/%d"
+
+msgid "UPGRADE_HINT"
+msgstr "E / X · Upgrade pulse tool for %d scrap"
+
+msgid "MAX_POWER"
+msgstr "Pulse Tool at maximum power"
+
+msgid "NOTICE_DOWN"
+msgstr "Suit disabled · Checkpoint restored"
+
+msgid "CLEAR_FIRST"
+msgstr "Disable the remaining security units: %d"
+
+msgid "BAY_RELEASE"
+msgstr "Unlock the bulkhead"
+
+msgid "BAY_FREIGHT"
+msgstr "Trip the crane breaker and clear the freight bay."
+
+msgid "BAY_FURNACE"
+msgstr "Dodge the arc and close the upper coolant valve."
+
+msgid "BAY_SECURITY"
+msgstr "Restore the lift. Shoot the cannon's blue core."
+
+msgid "FREIGHT_PANEL"
+msgstr "Freight Interlock"
+
+msgid "FURNACE_PANEL"
+msgstr "Cooling Relay"
+
+msgid "SECURITY_PANEL"
+msgstr "Launch Interlock"
+
+msgid "BOSS_GOAL"
+msgstr "Disable the security drill. Shoot its blue vent."
+
+msgid "BOSS_SHIELDED"
+msgstr "SECURITY DRILL  ·  WARNING"
+
+msgid "BOSS_OPEN"
+msgstr "SECURITY DRILL  ·  VENT EXPOSED"
+
+msgid "BOSS_CLEARED"
+msgstr "Security drill disabled · Boarding is clear"
+
+msgid "FREIGHT_RELAY"
+msgstr "Crane Breaker"
+
+msgid "FURNACE_RELAY"
+msgstr "Coolant Valve"
+
+msgid "SECURITY_RELAY"
+msgstr "Evacuation Lift"
+
+msgid "RELAY_ONLINE"
+msgstr "Service relay online"
+
+msgid "RELAY_HOLD"
+msgstr "Hold E / X to restore the service relay"
+
+msgid "RELAY_REQUIRED"
+msgstr "Restore the service relay on the upper platform first"
+
+msgid "RESTART_CONFIRM"
+msgstr "Start over? This clears the dock checkpoint, the onward journey, and weapon upgrades."
+
+msgid "RESTART_OK"
+msgstr "Start Over"
+
+msgid "RESTART_CANCEL"
+msgstr "Keep Playing"
+
+msgid "SKIP_BUTTON"
+msgstr "Skip"
+
+msgid "SHOT_ASCENT"
+msgstr "X—17  /  UPPER ATMOSPHERE"
+
+msgid "SHOT_ORBIT"
+msgstr "X—17 SYSTEM  /  ORBITAL TRANSIT"
+
+msgid "SHOT_APPROACH"
+msgstr "FOUNDRY MOON  /  ORBITAL APPROACH"
+
+msgid "SHOT_LANDING"
+msgstr "FOUNDRY MOON  /  MINE POWER STATION"
+
+msgid "LINE_ASCENT"
+msgstr "Clearing the dust belt. Prepare for orbital flight."
+
+msgid "LINE_TRANSIT"
+msgstr "Conventional thrust is enough to reach Foundry Moon. Follow the docking beacon."
+
+msgid "LINE_APPROACH"
+msgstr "Foundry Moon in sight. Beginning descent to the power station."
+
+msgid "LINE_LANDING"
+msgstr "Touchdown confirmed. The station lies just beyond the landing pad."
+
+msgid "FOUNDRY_CHAPTER"
+msgstr "01-2  /  FOUNDRY MOON"
+
+msgid "FOUNDRY_LEVEL"
+msgstr "Mine Power Station"
+
+msgid "FOUNDRY_LANDED"
+msgstr "Swallow landed  ·  Surface access restored"
+
+msgid "FOUNDRY_OBJECTIVE"
+msgstr "Leave the landing pad and check the station terminal ahead."
+
+msgid "FOUNDRY_CONTROLS"
+msgstr "A / D or arrows Move     Space Jump     E / X Read terminal     R Return to Dock checkpoint"
+
+msgid "FOUNDRY_TERMINAL"
+msgstr "E / X  ·  Read terminal"
+
+msgid "FOUNDRY_TERMINAL_OFFLINE"
+msgstr "Station entrance sealed"
+
+msgid "FOUNDRY_TERMINAL_READ"
+msgstr "The jump core is inside. Press interact again to enter."
+
+msgid "PRO_GAME"
+msgstr "Go Home · Beyond the Stars"
+
+msgid "PRO_TITLE"
+msgstr "Grandma Said Rain Was Sweet"
+
+msgid "PRO_X17"
+msgstr "PROLOGUE  /  COLONY X–17"
+
+msgid "PRO_COLONY"
+msgstr "On X–17, it never rains. The company says Earth is gone."
+
+msgid "PRO_CHILDHOOD"
+msgstr "LIN YUAN · AGE SEVEN"
+
+msgid "PRO_RAIN"
+msgstr "A pipe burst above the corridor. “Grandma, is this what rain on Earth feels like?”"
+
+msgid "PRO_OCEAN"
+msgstr "Grandma had never seen Earth. She showed him its ocean in an old film and played the waves again and again."
+
+msgid "PRO_INHERITANCE"
+msgstr "TWO HUNDRED YEARS AGO"
+
+msgid "PRO_PROMISE"
+msgstr "Inside the seed tin, his ancestors had kept a promise: “Once we settle in, we’ll come back for you.”"
+
+msgid "PRO_REPAIR"
+msgstr "LIN YUAN · AGE NINETEEN"
+
+msgid "PRO_CHIP"
+msgstr "After Grandma died, Lin found a hidden navigation chip. It held a recording from his missing mother, Lin Lan."
+
+msgid "PRO_SIGNAL"
+msgstr "SIGNAL ON THE CHIP"
+
+msgid "PRO_RADIO"
+msgstr "“This is the outer Solar System relay. To all colony fleets out of contact…”"
+
+msgid "PRO_DOCK_LOCATION"
+msgstr "X–17  /  ABANDONED DOCK NINE"
+
+msgid "PRO_COORDINATES"
+msgstr "A-Li helped check the recording offline. The coordinates pointed to Abandoned Dock Nine."
+
+msgid "PRO_ENTRY"
+msgstr "On maintenance night, they slipped inside to find a ship. Lin’s first job was to get the power back on."
+
+msgid "PRO_SKIP"
+msgstr "Skip prologue · Esc"
+
+msgid "PRO_SKIP_BUTTON"
+msgstr "Skip prologue"
+
+msgid "ALI_LOCKDOWN"
+msgstr "A-Li: Company locked us in. Try your mother’s crane wiring."
+
+msgid "ALI_CRANE"
+msgstr "A-Li: That’s her wiring. The crane line is clear."
+
+msgid "ALI_TRAPPED"
+msgstr "A-Li: Miners are trapped below. Power their lift."
+
+msgid "ALI_COOLANT"
+msgstr "A-Li: The arc is out. I’ll meet them at the lift."
+
+msgid "ALI_EVACUATED"
+msgstr "A-Li: They’re out. The crew sent oxygen to the Swallow."
+
+msgid "AUDIO_SETTINGS"
+msgstr "Audio Settings"
+
+msgid "AUDIO_MASTER"
+msgstr "Master Volume"
+
+msgid "AUDIO_MUSIC"
+msgstr "Background Music"
+
+msgid "AUDIO_EFFECTS"
+msgstr "Sound Effects"
+
+msgid "AUDIO_CLOSE"
+msgstr "Done"
+
+msgid "JOURNEY_CH_0"
+msgstr "01 · Ashes of Departure"
+
+msgid "JOURNEY_REWARD_0"
+msgstr "Core installed. Next destination · Lan"
+
+msgid "JOURNEY_CH_1"
+msgstr "02 · The Drowned Sea"
+
+msgid "JOURNEY_REWARD_1"
+msgstr "Deuterium loaded. Sumi joins the crew."
+
+msgid "JOURNEY_CH_2"
+msgstr "03 · Kingdom of Scrappers"
+
+msgid "JOURNEY_REWARD_2"
+msgstr "Armor fitted. Kaen charts a course to Mirror City."
+
+msgid "JOURNEY_CH_3"
+msgstr "04 · The Erased Home"
+
+msgid "JOURNEY_REWARD_3"
+msgstr "Earth coordinates recovered. Lin Lan is on Evernight."
+
+msgid "JOURNEY_CH_4"
+msgstr "05 · Lights in Evernight"
+
+msgid "JOURNEY_REWARD_4"
+msgstr "Prisoners safe. The transport joins the Swallow."
+
+msgid "JOURNEY_CH_5"
+msgstr "06 · The Last Gate"
+
+msgid "JOURNEY_REWARD_5"
+msgstr "Gate open. Earth has answered."
+
+msgid "JOURNEY_CH_6"
+msgstr "07 · Earth Approach"
+
+msgid "JOURNEY_REWARD_6"
+msgstr "Received, Beacon. We’ll fix it before we go."
+
+msgid "JOURNEY_R0"
+msgstr "The Repair Order"
+
+msgid "JOURNEY_R0_INTRO"
+msgstr "Beacon: The company traced your chip. Their patrols are already here."
+
+msgid "JOURNEY_R0_TASK0"
+msgstr "Copy the maintenance pass"
+
+msgid "JOURNEY_R0_RADIO0"
+msgstr "Lin Yuan: Access granted. The discarded drive is on the loading gantry."
+
+msgid "JOURNEY_R0_TASK1"
+msgstr "Recover the jump core"
+
+msgid "JOURNEY_R0_RADIO1"
+msgstr "A-Li: I’ll get the core to the Swallow. There’s a collapse alarm in the mine."
+
+msgid "JOURNEY_R1"
+msgstr "The Cutoff"
+
+msgid "JOURNEY_R1_INTRO"
+msgstr "A-Li: The other shift is behind the shelter door. Open a way out and I'll brace the supports."
+
+msgid "JOURNEY_R1_TASK0"
+msgstr "Open the miners' shelter door"
+
+msgid "JOURNEY_R1_RADIO0"
+msgstr "A-Li: The miners are out. Follow the floor lights or cover them from the catwalk."
+
+msgid "JOURNEY_R1_TASK1"
+msgstr "Meet the miners at the evacuation point"
+
+msgid "JOURNEY_R1_RADIO1"
+msgstr "Miner: Take our spare oxygen. Send us word when you find somewhere to go."
+
+msgid "JOURNEY_R2"
+msgstr "Ration Port"
+
+msgid "JOURNEY_R2_INTRO"
+msgstr "Sumi: They’re taking the clinic’s filter. Everything here is water, and children still queue for a drink."
+
+msgid "JOURNEY_R2_TASK0"
+msgstr "Help Sumi recover the clinic filter"
+
+msgid "JOURNEY_R2_RADIO0"
+msgstr "Sumi: Take my scatter module. The torpedo patrol is blocking the submarine."
+
+msgid "JOURNEY_R2_TASK1"
+msgstr "Reach the service submersible"
+
+msgid "JOURNEY_R2_RADIO1"
+msgstr "Sumi: Here's the submersible. Cross the loading bridge to the far terminal."
+
+msgid "JOURNEY_R3"
+msgstr "Beneath the Old City"
+
+msgid "JOURNEY_R3_INTRO"
+msgstr "Sumi: That was a school. The same company that approved the drilling sold us the evacuation."
+
+msgid "JOURNEY_R3_TASK0"
+msgstr "Equalize the service airlock"
+
+msgid "JOURNEY_R3_RADIO0"
+msgstr "Beacon: The near jet is off. Beyond the school, use the catwalk to pass above the next jet."
+
+msgid "JOURNEY_R3_TASK1"
+msgstr "Find the dry refinery airlock"
+
+msgid "JOURNEY_R3_RADIO1"
+msgstr "Sumi: This airlock leads to the valves. The maintenance log should be on the other side."
+
+msgid "JOURNEY_R4"
+msgstr "The Dredger Well"
+
+msgid "JOURNEY_R4_INTRO"
+msgstr "Sumi: The Tidemaw is ahead. Jump the low surge, duck the descending laser and watch the pressure vents."
+
+msgid "JOURNEY_R4_TASK0"
+msgstr "Open the high-pressure exhaust"
+
+msgid "JOURNEY_R4_RADIO0"
+msgstr "Sumi: Pressure is stable. Jump the flames and duck the laser. Bring down the serpent, then seal the leak at the far end."
+
+msgid "JOURNEY_R4_TASK1"
+msgstr "Cross the broken bridge to the seal station"
+
+msgid "JOURNEY_R4_RADIO1"
+msgstr "Sumi: Clean water is flowing again. I’m coming with you to find the restoration records."
+
+msgid "JOURNEY_R5"
+msgstr "The Distress Call"
+
+msgid "JOURNEY_R5_INTRO"
+msgstr "Beacon: The distress beacon is inside a debris field. The Iron Crown has the Swallow on a capture line."
+
+msgid "JOURNEY_R5_TASK0"
+msgstr "Release the capture anchors"
+
+msgid "JOURNEY_R5_RADIO0"
+msgstr "Kaen: Take the wreckage route. Hold jump to clear the broken track."
+
+msgid "JOURNEY_R5_TASK1"
+msgstr "Open the wreckage dock airlock"
+
+msgid "JOURNEY_R5_RADIO1"
+msgstr "Kaen: The cells are beyond the sorting yard. I’ll show you the crane route."
+
+msgid "JOURNEY_R6"
+msgstr "The Magnetic Gantry"
+
+msgid "JOURNEY_R6_INTRO"
+msgstr "Kaen: The Twin Sentinel has two independent arms. Disable a limb to stop its side of the pincer, or attack the core."
+
+msgid "JOURNEY_R6_TASK0"
+msgstr "Catch the drifting prison pod"
+
+msgid "JOURNEY_R6_RADIO0"
+msgstr "A-Li: Pod secured. Jump the Sentinel’s ground slam and take it down before locking the flagship."
+
+msgid "JOURNEY_R6_TASK1"
+msgstr "Cross the derailed tracks to the flagship airlock"
+
+msgid "JOURNEY_R6_RADIO1"
+msgstr "Kaen: The workers fitted your armor and a long-range antenna. I’ll take you to Mirror City."
+
+msgid "JOURNEY_R7"
+msgstr "The Empty Hotel"
+
+msgid "JOURNEY_R7_INTRO"
+msgstr "Siheng: Your reservation is still active. Return to X–17 using the enclosed coordinates."
+
+msgid "JOURNEY_R7_TASK0"
+msgstr "Read the colony ship index"
+
+msgid "JOURNEY_R7_RADIO0"
+msgstr "Beacon: The return route leads into company patrol space. Follow the original relay instead."
+
+msgid "JOURNEY_R7_TASK1"
+msgstr "Align the archive relay"
+
+msgid "JOURNEY_R7_RADIO1"
+msgstr "Siheng: An unverified broadcast is in quarantine. Defensive access is now active."
+
+msgid "JOURNEY_R8"
+msgstr "The Original Order"
+
+msgid "JOURNEY_R8_INTRO"
+msgstr "Lin Yuan: Siheng holds Earth's reply. Enter the defense bay and hit its core between barrages."
+
+msgid "JOURNEY_R8_TASK0"
+msgstr "Restart the broadcast at the entrance relay"
+
+msgid "JOURNEY_R8_RADIO0"
+msgstr "Beacon: Siheng attacks twice per volley. Dodge both, then fire when the core turns cyan."
+
+msgid "JOURNEY_R8_TASK1"
+msgstr "Cross the break and recover the original order"
+
+msgid "JOURNEY_R8_RADIO1"
+msgstr "Siheng: Quarantine lifted. I’m opening our long-range transmitter to you."
+
+msgid "JOURNEY_R9"
+msgstr "The Frozen Wall"
+
+msgid "JOURNEY_R9_INTRO"
+msgstr "A-Li: Stay close to the heaters to warm up. Someone is knocking from behind the wall."
+
+msgid "JOURNEY_R9_TASK0"
+msgstr "Restore the heating circuit"
+
+msgid "JOURNEY_R9_RADIO0"
+msgstr "Lin Yuan: The tapping is coming from the infirmary. I think I know who it is."
+
+msgid "JOURNEY_R9_TASK1"
+msgstr "Follow the tapping to the infirmary"
+
+msgid "JOURNEY_R9_RADIO1"
+msgstr "Lin Yuan: The infirmary door is open. Stay close; someone is inside."
+
+msgid "JOURNEY_R10"
+msgstr "Ignition in the Whiteout"
+
+msgid "JOURNEY_R10_INTRO"
+msgstr "Lin Lan: The Cinder Skull is blocking evacuation. Advance to the furnace and fire when its core flares cyan."
+
+msgid "JOURNEY_R10_TASK0"
+msgstr "Vent the Skull’s furnace at the heat exchanger"
+
+msgid "JOURNEY_R10_RADIO0"
+msgstr "A-Li: The vent is open. The furnace is speeding up. Hit the core between volleys."
+
+msgid "JOURNEY_R10_TASK1"
+msgstr "Cross the furnace rim and collect the core"
+
+msgid "JOURNEY_R10_RADIO1"
+msgstr "Lin Lan: Everyone is aboard. We leave together."
+
+msgid "JOURNEY_R11"
+msgstr "Send the Evidence"
+
+msgid "JOURNEY_R11_INTRO"
+msgstr "The governor demands the prisoners back. The Swallow refuses. Open the relays and let the colonies hear why."
+
+msgid "JOURNEY_R11_TASK0"
+msgstr "Power the outer relay"
+
+msgid "JOURNEY_R11_RADIO0"
+msgstr "Sumi: Lan has the evidence. Mirror City is verifying a copy."
+
+msgid "JOURNEY_R11_TASK1"
+msgstr "Transmit the unedited records"
+
+msgid "JOURNEY_R11_RADIO1"
+msgstr "Kaen: Some of the company ships are holding fire. Make for the hub."
+
+msgid "JOURNEY_R12"
+msgstr "Beacon’s Last Task"
+
+msgid "JOURNEY_R12_INTRO"
+msgstr "Beacon: The Rift Warden guards the hub. Move into the arena and strike between volleys."
+
+msgid "JOURNEY_R12_TASK0"
+msgstr "Synchronize the gate stabilizers"
+
+msgid "JOURNEY_R12_RADIO0"
+msgstr "Beacon: The stabilizer is synced. Disable the Warden and I can transfer into the hub."
+
+msgid "JOURNEY_R12_TASK1"
+msgstr "Defeat the Rift Warden and confirm Beacon’s transfer"
+
+msgid "JOURNEY_R12_RADIO1"
+msgstr "Beacon: Transfer complete. I’ll hold the door. Get the fleet through."
+
+msgid "JOURNEY_R13"
+msgstr "The Last Lock"
+
+msgid "JOURNEY_R13_INTRO"
+msgstr "Lin Lan: The Demolition Hydra is waiting ahead. Watch all nine mouths charge and keep changing positions."
+
+msgid "JOURNEY_R13_TASK0"
+msgstr "Cut the array’s shield power"
+
+msgid "JOURNEY_R13_RADIO0"
+msgstr "Kaen: Shields are down. Jump between the low shells and the rising fan. Duck the high volley, and fall back if the Hydra charges."
+
+msgid "JOURNEY_R13_TASK1"
+msgstr "Destroy the Hydra and release the demolition locks"
+
+msgid "JOURNEY_R13_RADIO1"
+msgstr "Beacon: The gate is stable. Move to the transfer deck before the flagship loses pressure."
+
+msgid "JOURNEY_R14"
+msgstr "Epilogue · The Little Tree by the Sea"
+
+msgid "JOURNEY_NEXT"
+msgstr "Proceed to the exit"
+
+msgid "JOURNEY_FINISH"
+msgstr "Return to the Swallow"
+
+msgid "JOURNEY_HOLD"
+msgstr "Hold E / X to interact"
+
+msgid "JOURNEY_WAIT"
+msgstr "Wait for the attack to pass"
+
+msgid "JOURNEY_BLOCKED"
+msgstr "Complete the marked objectives first"
+
+msgid "JOURNEY_RESTORE"
+msgstr "Checkpoint restored"
+
+msgid "JOURNEY_SAVED"
+msgstr "Checkpoint saved"
+
+msgid "JOURNEY_EXIT"
+msgstr "Exit"
+
+msgid "JOURNEY_ACTIONS"
+msgstr "J Fire    I/K Aim    L Lock aim    E Interact    R Checkpoint    S Crawl"
+
+msgid "JOURNEY_WARMTH"
+msgstr "Warmth %d%%"
+
+msgid "JOURNEY_HEATER"
+msgstr "Heater"
+
+msgid "JOURNEY_DOCK"
+msgstr "Return to Dock Nine"
+
+msgid "JOURNEY_END"
+msgstr "The way home is open"
+
+msgid "JOURNEY_UPGRADE"
+msgstr "E / X · Upgrade Pulse Tool (%d scrap)"
+
+msgid "JOURNEY_VALVE"
+msgstr "Attack incoming · Find cover"
+
+msgid "FOUNDRY_TERMINAL_ENTER"
+msgstr "E / X · confirm station entry"
+
+msgid "JOURNEY_TIME"
+msgstr "Time %ds"
+
+msgid "TEST_BADGE"
+msgstr "Test session · F9"
+
+msgid "TEST_TITLE"
+msgstr "Level Select"
+
+msgid "TEST_BOSS_GROUP"
+msgstr "Boss Stages"
+
+msgid "TEST_BOSS_COMPLETE"
+msgstr "Boss stage cleared"
+
+msgid "TEST_CHAPTERS"
+msgstr "Chapters"
+
+msgid "TEST_AREAS"
+msgstr "Start from"
+
+msgid "TEST_NOTICE"
+msgstr "Double-click an area to start. Test progress stays separate from your saved game."
+
+msgid "TEST_RETURN"
+msgstr "Exit test and load save"
+
+msgid "TEST_LAUNCH"
+msgstr "Start test"
+
+msgid "TEST_INTRO_DOCK"
+msgstr "Prologue and Dock Nine"
+
+msgid "TEST_DOCK_A"
+msgstr "Dock entrance · Power A"
+
+msgid "TEST_DOCK_B"
+msgstr "Scout encounter · Power B"
+
+msgid "TEST_DOCK_GATE"
+msgstr "Main gate"
+
+msgid "TEST_DOCK_FREIGHT"
+msgstr "Freight bay · Crane Breaker"
+
+msgid "TEST_DOCK_COOLING"
+msgstr "Cooling corridor · Coolant Valve"
+
+msgid "TEST_DOCK_SECURITY"
+msgstr "Security bay · Evacuation Lift"
+
+msgid "TEST_DOCK_DRILL"
+msgstr "Security Drill boss fight"
+
+msgid "TEST_DOCK_BOARD"
+msgstr "Launch berth · Board the Swallow"
+
+msgid "JOURNEY_01_4"
+msgstr "The Blockade Gate"
+
+msgid "JOURNEY_01_4_INTRO"
+msgstr "A-Li: Cut the entry feeder first. The low bay avoids charges; watch cutters on the high deck and move out of strike markers."
+
+msgid "JOURNEY_01_4_TASK0"
+msgstr "Cut the entry feeder and start the fight"
+
+msgid "JOURNEY_01_4_RADIO0"
+msgstr "A-Li: Feeder cut. Advance into the arena. Jump over the drill head when it charges."
+
+msgid "JOURNEY_01_4_TASK1"
+msgstr "Enter the arena and defeat the Blockade Drill"
+
+msgid "JOURNEY_01_4_RADIO1"
+msgstr "A-Li: Fire when the drill pauses, and move out of the marked strike zones."
+
+msgid "JOURNEY_01_4_TASK2"
+msgstr "Cross the broken bridge and cut the last feeder"
+
+msgid "JOURNEY_01_4_RADIO2"
+msgstr "Miner: We’ll keep the road clear. The Swallow can lift off."
+
+msgid "JOURNEY_02_3"
+msgstr "The Refinery Interior"
+
+msgid "JOURNEY_02_3_INTRO"
+msgstr "Sumi: Three lines feed the leaking pipe. Close them from left to right, then copy the maintenance log."
+
+msgid "JOURNEY_02_3_TASK0"
+msgstr "Divert line one · intake"
+
+msgid "JOURNEY_02_3_RADIO0"
+msgstr "Sumi: Intake cut. The first pressure jet is down."
+
+msgid "JOURNEY_02_3_TASK1"
+msgstr "Divert line two · return"
+
+msgid "JOURNEY_02_3_RADIO1"
+msgstr "A-Li: I found a sealing plate in the warehouse. Keep going."
+
+msgid "JOURNEY_02_3_TASK2"
+msgstr "Divert line three · bypass"
+
+msgid "JOURNEY_02_3_RADIO2"
+msgstr "Sumi: The maintenance terminal is clear. Copy the log before they erase it."
+
+msgid "JOURNEY_02_3_TASK3"
+msgstr "Copy the maintenance log"
+
+msgid "JOURNEY_02_3_RADIO3"
+msgstr "Lin Yuan: They had the plates. The order to keep refining was signed months ago."
+
+msgid "JOURNEY_03_2"
+msgstr "Wreckage Dock"
+
+msgid "JOURNEY_03_2_INTRO"
+msgstr "Kaen: The next gap is too wide to jump. Use the magnetic crane to move the cargo platform across."
+
+msgid "JOURNEY_03_2_TASK0"
+msgstr "Pull the cargo platform into the gap"
+
+msgid "JOURNEY_03_2_RADIO0"
+msgstr "Kaen: The cargo is locked in place. Land on it before jumping to the far side."
+
+msgid "JOURNEY_03_2_TASK1"
+msgstr "Open the sorting airlock"
+
+msgid "JOURNEY_03_2_RADIO1"
+msgstr "Pilot: I saw a woman named Lin Lan here years ago. They sent her farther out."
+
+msgid "JOURNEY_03_3"
+msgstr "The Names on the List"
+
+msgid "JOURNEY_03_3_INTRO"
+msgstr "Prisoner: Kaen? You flew the ship that brought us here. Crawl under the scanner by the holding cells."
+
+msgid "JOURNEY_03_3_TASK0"
+msgstr "Disable the cellblock scanner"
+
+msgid "JOURNEY_03_3_RADIO0"
+msgstr "Kaen: You’re right. I’ll hand over my flight logs. The release terminal is ahead."
+
+msgid "JOURNEY_03_3_TASK1"
+msgstr "Release the prisoners and record their names"
+
+msgid "JOURNEY_03_3_RADIO1"
+msgstr "Beacon: Prison pod detached. The magnetic gantry can still catch it."
+
+msgid "JOURNEY_04_2"
+msgstr "Deep in the Contracts"
+
+msgid "JOURNEY_04_2_INTRO"
+msgstr "Beacon: Follow the dotted guides to send light through both mirrors to the prism. Then align the prism to open the archive route."
+
+msgid "JOURNEY_04_2_TASK0"
+msgstr "Align mirror one with the upper relay"
+
+msgid "JOURNEY_04_2_RADIO0"
+msgstr "Beacon: Light reached the upper mirror. Aim the second mirror at the prism receiver."
+
+msgid "JOURNEY_04_2_TASK1"
+msgstr "Align mirror two with the prism receiver"
+
+msgid "JOURNEY_04_2_RADIO1"
+msgstr "Siheng: The prism has power. Align it to open the archive route."
+
+msgid "JOURNEY_04_2_TASK2"
+msgstr "Read the original contract"
+
+msgid "JOURNEY_04_2_RADIO2"
+msgstr "Lin Yuan: The company rewrote our debts to keep everyone on the colonies."
+
+msgid "JOURNEY_04_4"
+msgstr "Calling Earth"
+
+msgid "JOURNEY_04_4_INTRO"
+msgstr "Siheng: The archive is safe. You may attach a personal message to the verified records."
+
+msgid "JOURNEY_04_4_TASK0"
+msgstr "Verify and back up the evidence"
+
+msgid "JOURNEY_04_4_RADIO0"
+msgstr "Beacon: Include a message about your grandmother, or send a message from the colonies."
+
+msgid "JOURNEY_04_4_TASK1"
+msgstr "Transmit the evidence and your message"
+
+msgid "JOURNEY_04_4_RADIO1"
+msgstr "Earth Control: We received your grandmother’s story. We’ll be here when you arrive."
+
+msgid "JOURNEY_05_2"
+msgstr "Words Left Unsaid"
+
+msgid "JOURNEY_05_2_INTRO"
+msgstr "Lin Lan: You kept her watch. I used to check it before every shift."
+
+msgid "JOURNEY_05_2_TASK0"
+msgstr "Return Grandmother’s watch to Lin Lan"
+
+msgid "JOURNEY_05_2_RADIO0"
+msgstr "Lin Yuan: Take this mortar module. Clear the patrol and get Lin Lan to the terminal."
+
+msgid "JOURNEY_05_2_TASK1"
+msgstr "Meet Lin Lan at the infirmary exit"
+
+msgid "JOURNEY_05_2_RADIO1"
+msgstr "Lin Lan: Check the transport before we open the prison blocks. It needs to carry everyone."
+
+msgid "JOURNEY_05_3"
+msgstr "More Than One Ship"
+
+msgid "JOURNEY_05_3_INTRO"
+msgstr "Lin Lan: Test the engine and seal the cabin before you release the prisoners."
+
+msgid "JOURNEY_05_3_TASK0"
+msgstr "Test the transport engine"
+
+msgid "JOURNEY_05_3_RADIO0"
+msgstr "Beacon: The main engine can run. Check the pressure seals next."
+
+msgid "JOURNEY_05_3_TASK1"
+msgstr "Check and seal the passenger cabin"
+
+msgid "JOURNEY_05_3_RADIO1"
+msgstr "Lin Lan: Cabin pressure is holding. Open the prison corridor."
+
+msgid "JOURNEY_05_3_TASK2"
+msgstr "Release the four evacuation groups"
+
+msgid "JOURNEY_05_3_RADIO2"
+msgstr "A-Li: The loading lane is connected. Restore power to the far platform."
+
+msgid "JOURNEY_06_1"
+msgstr "Terms of Passage"
+
+msgid "JOURNEY_06_1_INTRO"
+msgstr "Governor: Hand over the prisoners and I’ll grant passage. Lin Yuan: Nobody is going back."
+
+msgid "JOURNEY_06_1_TASK_ALT"
+msgstr "Upper route · Take over communications"
+
+msgid "JOURNEY_06_1_RADIO_ALT"
+msgstr "Kaen: Comms are ours. That will disable the overhead defenses on the relay and evacuation routes."
+
+msgid "JOURNEY_06_1_TASK0"
+msgstr "Brief the crew and choose an approach"
+
+msgid "JOURNEY_06_1_RADIO0"
+msgstr "Kaen: Upper deck to seize comms, or stay low to disable the perimeter. Both reach the relay hub."
+
+msgid "JOURNEY_06_1_TASK1"
+msgstr "Lower route · Disengage the perimeter locks"
+
+msgid "JOURNEY_06_1_RADIO1"
+msgstr "A-Li: Outer locks are open. That will disable the ground defenses on the relay and evacuation routes."
+
+msgid "JOURNEY_06_5"
+msgstr "The Last Transfer"
+
+msgid "JOURNEY_06_5_INTRO"
+msgstr "Kaen: The engineering deck is coming apart. Three surrendered crew will join the rescued people in five groups heading for the shuttle."
+
+msgid "JOURNEY_06_5_TASK0"
+msgstr "Open the evacuation route"
+
+msgid "JOURNEY_06_5_RADIO0"
+msgstr "Kaen: Power the collar before you cycle the pressure lock."
+
+msgid "JOURNEY_06_5_TASK1"
+msgstr "Wait for the crew, then board the shuttle"
+
+msgid "JOURNEY_06_5_RADIO1"
+msgstr "Beacon: Refugee transport through. Swallow, you’re next. Earth has your signal."
+
+msgid "JOURNEY_ROTATE"
+msgstr "Press E / X to turn the mirror"
+
+msgid "JOURNEY_GROUPS"
+msgstr "Evacuated %d/%d"
+
+msgid "JOURNEY_ESCORT_WAIT"
+msgstr "Wait for the others to reach you"
+
+msgid "JOURNEY_SCANNER_ALARM"
+msgstr "Scanner alarm · Patrol inbound"
+
+msgid "JOURNEY_MESSAGE_A"
+msgstr "J / RB Change message · Grandmother"
+
+msgid "JOURNEY_MESSAGE_B"
+msgstr "J / RB Change message · The colonies"
+
+msgid "JOURNEY_EARTH_REPLY_B"
+msgstr "Earth Control: Your message reached us. We’re opening a channel for the colonies."
+
+msgid "JOURNEY_ROUTE_CHOICE"
+msgstr "Upper relay cuts overhead defenses · Ground console cuts low defenses"
+
+msgid "JOURNEY_CHILLED"
+msgstr "Chilled · slowed"
+
+msgid "JOURNEY_ENEMY_GUARD"
+msgstr "Company guard · Crouch under both shots"
+
+msgid "JOURNEY_ENEMY_DIVER_DRONE"
+msgstr "Dive drone · Move out of its marked path"
+
+msgid "JOURNEY_ENEMY_DEEP_DIVER"
+msgstr "Deep Tide guard · Watch where the arcing shots land"
+
+msgid "JOURNEY_ENEMY_PRESSURE_TURRET"
+msgstr "Pressure cannon · Move once its aim locks"
+
+msgid "JOURNEY_ENEMY_CROSSFIRE_TURRET"
+msgstr "Crossfire turret · Shoot the housing, or go prone for the low mount"
+
+msgid "JOURNEY_ENEMY_SCATTER_PIRATE"
+msgstr "Iron Crown gunner · Use cover against the spread"
+
+msgid "JOURNEY_ENEMY_BOARDING_RAIDER"
+msgstr "Boarding raider · Jump over the ground charge"
+
+msgid "JOURNEY_ENEMY_FROST_GUARD"
+msgstr "Cryo guard · Leave the frost cloud before it slows you"
+
+msgid "JOURNEY_ENEMY_RELAY_POD"
+msgstr "Relay drone · Crouch under the high shot and jump the low shot"
+
+msgid "JOURNEY_ENEMY_SHIELD_GUARD"
+msgstr "Shield guard · Flank or fire while its shield drops"
+
+msgid "JOURNEY_ARENA_01_4"
+msgstr "Blockade Drill · Jump the charge and returning cutter. Fire when the vent turns blue."
+
+msgid "JOURNEY_ARENA_02_4"
+msgstr "Tidemaw Serpent · Jump the fire, duck under the laser"
+
+msgid "JOURNEY_ARENA_03_4"
+msgstr "Twin Sentinel · Watch both heads before you move"
+
+msgid "JOURNEY_ARENA_04_3"
+msgstr "Archive defense · Watch for both attacks before the core opens"
+
+msgid "JOURNEY_ARENA_05_4"
+msgstr "Cinder Skull · Jump the fire and stay between the flame pillars"
+
+msgid "JOURNEY_ARENA_06_3"
+msgstr "Rift Warden · Watch the marked lanes and shoot when the core opens"
+
+msgid "COLOSSUS_HEAD"
+msgstr "Head %d · %s"
+
+msgid "COLOSSUS_FIRE"
+msgstr "Low flame jet · Jump"
+
+msgid "COLOSSUS_LASER"
+msgstr "Full-width laser · Duck"
+
+msgid "COLOSSUS_FROST"
+msgstr "Frost spray · Duck or back away"
+
+msgid "COLOSSUS_MORTAR"
+msgstr "Double mortar volley · Gold markers hit before blue"
+
+msgid "COLOSSUS_ARC"
+msgstr "Lightning strike · Clear the marked ring"
+
+msgid "COLOSSUS_WAVE"
+msgstr "Two-way slag surge · Jump as the crest approaches"
+
+msgid "COLOSSUS_EMBERS"
+msgstr "Flame pillars · Get between them"
+
+msgid "COLOSSUS_RAM"
+msgstr "Ground slam · Jump or clear the impact"
+
+msgid "COLOSSUS_SHARDS"
+msgstr "Staggered shrapnel · Use the gap between lanes"
+
+msgid "JOURNEY_BOSS_DOWN"
+msgstr "Boss disabled · Finish the remaining controls"
+
+msgid "JOURNEY_ARCHIVE_OPEN"
+msgstr "Core exposed · Fire now"
+
+
+msgid "JOURNEY_SKULL_OPEN"
+msgstr "Furnace core exposed · Fire now"
+
+
+msgid "JOURNEY_ARCHIVE_LOW"
+msgstr "Low scan · Jump over the beam"
+
+msgid "JOURNEY_DEFEAT_CORE"
+msgstr "Defeat the boss to continue"
+
+msgid "GEAR_PULSE"
+msgstr "Pulse"
+
+msgid "GEAR_SCATTER"
+msgstr "Scatter"
+
+msgid "GEAR_RAIL"
+msgstr "Rail"
+
+msgid "GEAR_EMP"
+msgstr "EMP"
+
+msgid "GEAR_MORTAR"
+msgstr "Mortar"
+
+msgid "GEAR_UNLOCKED"
+msgstr "%s module acquired · Press %d to equip"
+
+msgid "JOURNEY_DEFENDERS_LEFT"
+msgstr "Clear the marked defenders · %d remaining"
+
+msgid "JOURNEY_DEFENDERS_BLOCK"
+msgstr "Clear the marked defenders first"
+
+msgid "JOURNEY_ENEMY_TORPEDO_DRONE"
+msgstr "Torpedo drone · Jump over the low torpedo"
+
+msgid "JOURNEY_ENEMY_RAIL_GUNNER"
+msgstr "Rail gunner · Duck below its charge line"
+
+msgid "JOURNEY_ENEMY_PRISM_SENTRY"
+msgstr "Prism sentry · Watch the three split shots"
+
+msgid "JOURNEY_ENEMY_REPAIR_CRAWLER"
+msgstr "Repair crawler · Take it out before the units it repairs"
+
+msgid "JOURNEY_ENEMY_RIFT_LANCER"
+msgstr "Rift lancer · Leave the target mark before it strikes"
+
+msgid "JOURNEY_ARCHIVE_WAVE"
+msgstr "Tracking sweep · Watch the arrows and jump the moving scan"
+
+msgid "JOURNEY_ARCHIVE_PRISM"
+msgstr "Prism spread · The center ray ricochets off the deck"
+
+msgid "JOURNEY_ARCHIVE_LOCKDOWN"
+msgstr "Moving prism array · Follow the gaps between the columns"
+
+msgid "JOURNEY_ARCHIVE_CASCADE"
+msgstr "Staggered lightning · Sides first, center second"
+
+msgid "COLOSSUS_UNDERTOW"
+msgstr "Pressure burst · Watch the arcs and jump the incoming shells"
+
+msgid "COLOSSUS_RIFT"
+msgstr "Two gate passes · Duck under high gates, jump over low gates"
+
+msgid "JOURNEY_DRILL_CUTTERS"
+msgstr "High cutters · Go prone until both pass"
+
+msgid "JOURNEY_DRILL_VENTS"
+msgstr "Fissure vents · Clear the glowing spots before they erupt"
+
+msgid "JOURNEY_DRILL_OVERDRIVE"
+msgstr "Overdrive · Hold jump to clear the chain of shockwaves"
+
+msgid "JOURNEY_TIDEMAW_BACKWASH"
+msgstr "The high beam is out · Jump the backwash"
+
+msgid "EPILOGUE_ARRIVE"
+msgstr "The fleet reached the Solar System. Mirror City's message had arrived first, and an Earth patrol was waiting."
+
+msgid "EPILOGUE_SETTLE"
+msgstr "Health checks, housing, and unfamiliar gravity. It took Lin Lan time to trust a door she could open from the inside."
+
+msgid "EPILOGUE_FIRST_SEA"
+msgstr "Weeks later, Lin Yuan saw the ocean for the first time. He stepped back when the surf washed up to his boots."
+
+msgid "EPILOGUE_SISTER"
+msgstr "A-Li laughed, then lifted his communicator to film the sea for his sister back on X–17."
+
+msgid "EPILOGUE_SUMI"
+msgstr "Sumi joined the restoration project and gathered records that could help restore Lan's waters."
+
+msgid "EPILOGUE_KAEN"
+msgstr "Kaen handed investigators his flight logs, including the orders he had once carried out."
+
+msgid "EPILOGUE_SEEDS"
+msgstr "Grandmother's seeds could no longer grow. Lin Yuan sat for a long time by the sea with the box in his hands."
+
+msgid "EPILOGUE_SAPLING"
+msgstr "Lin Lan brought a little tree from the nursery. Together they planted it on the recovering coast."
+
+msgid "EPILOGUE_MARKER"
+msgstr "They buried the old seeds beside the tree. A marker carried her name, her birth date, and the place she had lived, X–17."
+
+msgid "EPILOGUE_YEAR"
+msgstr "A year later, the little tree had grown. Lin Yuan went back to see it before departure."
+
+msgid "EPILOGUE_RETURN_PLAN"
+msgstr "The Swallow would join the relief fleet, bringing medicine, water purifier parts, and radios out, and carrying people back."
+
+msgid "EPILOGUE_BEACON"
+msgstr "Beacon: Swallow, your port heat sink is still vibrating. Recommend an inspection before departure."
+
+msgid "EPILOGUE_ALI"
+msgstr "A-Li: All this way, and it's still telling us how to fix the ship."
+
+msgid "EPILOGUE_LIN"
+msgstr "Lin Yuan: Copy, Beacon. We'll leave when it's fixed."
+
+msgid "EPILOGUE_LAST_LINE"
+msgstr "This time, they knew the way back."
+
+msgid "EPILOGUE_DASH_WARNING"
+msgstr "PORT HEAT SINK · VIBRATION"
+
+msgid "EPILOGUE_DASH_ACK"
+msgstr "INSPECTION CONFIRMED"
+
+msgid "EPILOGUE_SHOT_ARRIVAL"
+msgstr "The Solar System"
+
+msgid "EPILOGUE_SHOT_SHORE"
+msgstr "The coast"
+
+msgid "EPILOGUE_SHOT_RELIEF"
+msgstr "The relief station"
+
+msgid "EPILOGUE_SHOT_PLANTING"
+msgstr "The little tree"
+
+msgid "EPILOGUE_SHOT_YEAR"
+msgstr "One year later"
+
+msgid "EPILOGUE_SHOT_SWALLOW"
+msgstr "Aboard the Swallow"
+
+msgid "EPILOGUE_SKIP"
+msgstr "Skip epilogue · Esc"
+
+msgid "JOURNEY_02_1A_TITLE"
+msgstr "Tide Gate Service Gallery"
+
+msgid "JOURNEY_02_1A_INTRO"
+msgstr "Sumi: The old city still has water service. Isolate the intake, return, and overflow in order or the pumps will flood inhabited decks."
+
+msgid "JOURNEY_02_1A_TASK1"
+msgstr "Release the maintenance gate"
+
+msgid "JOURNEY_02_1A_RADIO1"
+msgstr "Sumi: The first jet is still venting. Watch the warning lamp before crossing the broken deck."
+
+msgid "JOURNEY_02_1A_TASK2"
+msgstr "Isolate the return pipe"
+
+msgid "JOURNEY_02_1A_RADIO2"
+msgstr "Sumi: The return pipe is stable. Follow it to the pump and look for the lift and lower treads."
+
+msgid "JOURNEY_02_1A_TASK3"
+msgstr "Set tide-lock pressure at the pump"
+
+msgid "JOURNEY_02_1A_RADIO3"
+msgstr "Sumi: We can open the tide gate. Divert the overflow back to the public reservoir."
+
+msgid "JOURNEY_02_1A_TASK4"
+msgstr "Reconnect the public reservoir"
+
+msgid "JOURNEY_02_1A_RADIO4"
+msgstr "Sumi: The old city can keep its water. The next ramp leads to the old streets."
+
+msgid "JOURNEY_02_3A_TITLE"
+msgstr "Seabed Pump House"
+
+msgid "JOURNEY_02_3A_INTRO"
+msgstr "Sumi: The workshaft pipes run beneath the seabed. Wire up the backup pumps so we'll have our own pressure circuit."
+
+msgid "JOURNEY_02_3A_TASK1"
+msgstr "Connect the backup pump"
+
+msgid "JOURNEY_02_3A_RADIO1"
+msgstr "Sumi: The pump is turning. Deep Tide torpedo drones are coming through the pilings."
+
+msgid "JOURNEY_02_3A_TASK2"
+msgstr "Switch the upper check valve"
+
+msgid "JOURNEY_02_3A_RADIO2"
+msgstr "Sumi: Check valve locked, service board lowered. Cross to the probe; approach saved."
+
+msgid "JOURNEY_02_3A_TASK3"
+msgstr "Connect the water-level probe"
+
+msgid "JOURNEY_02_3A_RADIO3"
+msgstr "Sumi: We can read the workshaft pressure. Run one more emergency diversion."
+
+msgid "JOURNEY_02_3A_TASK4"
+msgstr "Set the pump house to emergency circulation"
+
+msgid "JOURNEY_02_3A_RADIO4"
+msgstr "Sumi: The backup circuit will hold. Head to the Deep Tide Shaft."
+
+msgid "JOURNEY_03_1A_TITLE"
+msgstr "Capture Anchor Walkway"
+
+msgid "JOURNEY_03_1A_INTRO"
+msgstr "Kaen: The flagship still has three anchors on the Swallow's hull. Follow the cables. I'll hold our heading from the ship."
+
+msgid "JOURNEY_03_1A_TASK1"
+msgstr "Release the near capture anchor"
+
+msgid "JOURNEY_03_1A_RADIO1"
+msgstr "Kaen: The first anchor is free. Watch for rail gunners on the far side."
+
+msgid "JOURNEY_03_1A_TASK2"
+msgstr "Reverse the central winch"
+
+msgid "JOURNEY_03_1A_RADIO2"
+msgstr "Kaen: I can slack the second cable. Hit the emergency cutoff on the outer winch."
+
+msgid "JOURNEY_03_1A_TASK3"
+msgstr "Shut down the outer anchor winch"
+
+msgid "JOURNEY_03_1A_RADIO3"
+msgstr "Kaen: The cable has gone slack. Jump the gap and pull the tow line clear of the Swallow."
+
+msgid "JOURNEY_03_1A_TASK4"
+msgstr "Release the final tow line"
+
+msgid "JOURNEY_03_1A_RADIO4"
+msgstr "Kaen: The ship can move. The airlock to the wreck dock is on your right."
+
+msgid "JOURNEY_03_3A_TITLE"
+msgstr "Cell Transfer Deck"
+
+msgid "JOURNEY_03_3A_INTRO"
+msgstr "Kaen: Test the mag boots in the marked chamber. Beyond it, crawl under the backup scanner."
+
+msgid "JOURNEY_03_3A_TASK1"
+msgstr "Disable the transfer scanner"
+
+msgid "JOURNEY_03_3A_RADIO1"
+msgstr "Kaen: Surveillance is down. The upper control panel has the cell numbers and docking positions."
+
+msgid "JOURNEY_03_3A_TASK2"
+msgstr "Copy the cell numbers and docking positions"
+
+msgid "JOURNEY_03_3A_RADIO2"
+msgstr "Kaen: The numbers match. Switch the transfer cages to the manual track before they slide toward the flagship."
+
+msgid "JOURNEY_03_3A_TASK3"
+msgstr "Switch to the manual transfer track"
+
+msgid "JOURNEY_03_3A_RADIO3"
+msgstr "Kaen: Security is blocking the last latch. I'll keep the cages behind you."
+
+msgid "JOURNEY_03_3A_TASK4"
+msgstr "Secure the end latch"
+
+msgid "JOURNEY_03_3A_RADIO4"
+msgstr "Kaen: The flagship has lost control of the cages. Head to the magnetic gantry. I'll bring the next group."
+
+msgid "JOURNEY_04_1A_TITLE"
+msgstr "Colony Ship Registry"
+
+msgid "JOURNEY_04_1A_INTRO"
+msgstr "Beacon: The hotel card opens the ship registry. Look for the earliest passenger ships. Their records may still contain routes to Earth."
+
+msgid "JOURNEY_04_1A_TASK1"
+msgstr "Open the registry with the hotel card"
+
+msgid "JOURNEY_04_1A_RADIO1"
+msgstr "Beacon: Access restored. A working index terminal is still online on the upper deck."
+
+msgid "JOURNEY_04_1A_TASK2"
+msgstr "Read the first passenger ship index"
+
+msgid "JOURNEY_04_1A_RADIO2"
+msgstr "Beacon: Some routes have only checksums left. Verify them against the paper backup on the other side."
+
+msgid "JOURNEY_04_1A_TASK3"
+msgstr "Match paper backups to the route checksums"
+
+msgid "JOURNEY_04_1A_RADIO3"
+msgstr "Beacon: The names match. The defense units have registered us as intruders."
+
+msgid "JOURNEY_04_1A_TASK4"
+msgstr "Save the passenger and route registry"
+
+msgid "JOURNEY_04_1A_RADIO4"
+msgstr "Beacon: Registry saved. We know which contracts to look up now."
+
+msgid "JOURNEY_04_2A_TITLE"
+msgstr "Archive Cold Vault"
+
+msgid "JOURNEY_04_2A_INTRO"
+msgstr "Beacon: The originals are in the offline vault. Follow the guide lines and align three mirrors to bypass the broken nodes."
+
+msgid "JOURNEY_04_2A_TASK1"
+msgstr "Aim the first mirror at the upper deck"
+
+msgid "JOURNEY_04_2A_RADIO1"
+msgstr "Beacon: The first prism is aligned. Cross the light bridge to the upper mirror."
+
+msgid "JOURNEY_04_2A_TASK2"
+msgstr "Aim the second mirror at the lower deck"
+
+msgid "JOURNEY_04_2A_RADIO2"
+msgstr "Beacon: The beam reaches the lower deck. The vault's prism sentries are on patrol."
+
+msgid "JOURNEY_04_2A_TASK3"
+msgstr "Aim the third mirror at the receiver"
+
+msgid "JOURNEY_04_2A_RADIO3"
+msgstr "Beacon: The receiver is lit. Verify the signatures on the original orders."
+
+msgid "JOURNEY_04_2A_TASK4"
+msgstr "Verify the archived signatures"
+
+msgid "JOURNEY_04_2A_RADIO4"
+msgstr "Beacon: The signatures are genuine. We can confront Siheng with the originals."
+
+msgid "JOURNEY_05_1A_TITLE"
+msgstr "Heating Conduit"
+
+msgid "JOURNEY_05_1A_INTRO"
+msgstr "Lin Lan: The maintenance crew left heating stations along the corridor. Warm it up before we open the infirmary doors."
+
+msgid "JOURNEY_05_1A_TASK1"
+msgstr "Restore power to the heating bus"
+
+msgid "JOURNEY_05_1A_RADIO1"
+msgstr "Lin Lan: I can hear the pipes. Take the upper deck to the heat exchanger."
+
+msgid "JOURNEY_05_1A_TASK2"
+msgstr "Adjust the district heat exchanger"
+
+msgid "JOURNEY_05_1A_RADIO2"
+msgstr "Lin Lan: Temperatures here are stable. Cross the gap and look for the heater by the wall."
+
+msgid "JOURNEY_05_1A_TASK3"
+msgstr "Restart the infirmary heating loop"
+
+msgid "JOURNEY_05_1A_RADIO3"
+msgstr "Lin Lan: The infirmary is warming up. Security is here. Don't let the crawlers patch them up."
+
+msgid "JOURNEY_05_1A_TASK4"
+msgstr "Open the infirmary thermal door"
+
+msgid "JOURNEY_05_1A_RADIO4"
+msgstr "Lin Lan: The door is open. Someone is waiting inside."
+
+msgid "JOURNEY_05_3A_TITLE"
+msgstr "Transport Service Deck"
+
+msgid "JOURNEY_05_3A_INTRO"
+msgstr "Lin Lan: The transport can fly. Three groups are cut off on the service deck. Check the seals before calling them out."
+
+msgid "JOURNEY_05_3A_TASK1"
+msgstr "Open the service airlock panel"
+
+msgid "JOURNEY_05_3A_RADIO1"
+msgstr "Lin Lan: We're inside. Connect the upper-deck seal test circuit."
+
+msgid "JOURNEY_05_3A_TASK2"
+msgstr "Verify the service bay pressure sensors"
+
+msgid "JOURNEY_05_3A_RADIO2"
+msgstr "Lin Lan: Pressure is safe. Activate the intercom and tell the remaining groups which route to take."
+
+msgid "JOURNEY_05_3A_TASK3"
+msgstr "Call the three groups out"
+
+msgid "JOURNEY_05_3A_RADIO3"
+msgstr "Lin Lan: They're moving. Keep the boarding lane clear until everyone arrives."
+
+msgid "JOURNEY_05_3A_TASK4"
+msgstr "Confirm all three groups are safely aboard"
+
+msgid "JOURNEY_05_3A_RADIO4"
+msgstr "Lin Lan: Everyone in these groups is aboard. We still need the stabilizer crystal."
+
+msgid "JOURNEY_06_3A_TITLE"
+msgstr "Demolition Array Power Gallery"
+
+msgid "JOURNEY_06_3A_INTRO"
+msgstr "Beacon: Three external feeders still power the array. Cut them here so we can enter the flagship engineering deck from maintenance."
+
+msgid "JOURNEY_06_3A_TASK1"
+msgstr "Disconnect the first feeder"
+
+msgid "JOURNEY_06_3A_RADIO1"
+msgstr "Beacon: Feeder one is down. The second isolator is overhead. Deck weapons are still active."
+
+msgid "JOURNEY_06_3A_TASK2"
+msgstr "Disconnect the second feeder"
+
+msgid "JOURNEY_06_3A_RADIO2"
+msgstr "Beacon: A section of the deck is missing. Sprint-jump the gap to reach the standalone breaker."
+
+msgid "JOURNEY_06_3A_TASK3"
+msgstr "Disconnect the third feeder"
+
+msgid "JOURNEY_06_3A_RADIO3"
+msgstr "Beacon: External power is cut. The ship's guards are converging on the engineering entrance."
+
+msgid "JOURNEY_06_3A_TASK4"
+msgstr "Send bypass coordinates to Kaen"
+
+msgid "JOURNEY_06_3A_RADIO4"
+msgstr "Kaen: Received. I'll bring the shuttle to the marked position."
+
+msgid "JOURNEY_06_3A_TASK5"
+msgstr "Release the engineering access interlock"
+
+msgid "JOURNEY_06_3A_RADIO5"
+msgstr "Beacon: The door is open and the remaining guards are falling back. The Hydra is still active. Watch its core."
+
+msgid "JOURNEY_ELITE_1"
+msgstr "Elite scatter rifle · Move away from the fan"
+
+msgid "JOURNEY_ELITE_2"
+msgstr "Elite rail rifle · Duck below the charge line"
+
+msgid "JOURNEY_ELITE_3"
+msgstr "Elite ion launcher · Move after it locks on"
+
+msgid "JOURNEY_ELITE_4"
+msgstr "Elite mortar · Keep clear of the blast"
+
+msgid "TRIP_DEPART"
+msgstr "Departure"
+
+msgid "TRIP_ASCENT_STAGE"
+msgstr "Clearing the launch corridor"
+
+msgid "TRIP_CRUISE_STAGE"
+msgstr "Deep-space cruise"
+
+msgid "TRIP_APPROACH_STAGE"
+msgstr "Orbital approach"
+
+msgid "TRIP_DOCKING"
+msgstr "Docking"
+
+msgid "TRIP_REACHED"
+msgstr "Arrival"
+
+msgid "TRIP_ASCENT"
+msgstr "Both drives are stable. Clearing the departure corridor."
+
+msgid "TRIP_CRUISE"
+msgstr "Cruise thrust is steady. Following the plotted route."
+
+msgid "TRIP_APPROACH"
+msgstr "Destination in sight. Switching to approach thrust."
+
+msgid "TRIP_ARRIVAL"
+msgstr "Relative speed is zero. The approach is complete."
+
+msgid "JOURNEY_EXIT_PRESS"
+msgstr "Press E / X to proceed"
+
+msgid "LIFT_EXIT_ASCEND"
+msgstr "Press E / X to ride up to %s"
+
+msgid "LIFT_EXIT_DESCEND"
+msgstr "Press E / X to ride down to %s"
+
+msgid "TIDE_FIXED_TREAD"
+msgstr "Jump across the fixed treads and watch the jet warning"
+
+msgid "JOURNEY_BOSS_ARMOR"
+msgstr "Boss · Armor active"
+
+msgid "JOURNEY_BOSS_EXPOSED"
+msgstr "Boss · Open to fire"
+
+msgid "JOURNEY_BOSS_CHECKPOINT"
+msgstr "Boss defeated · Checkpoint saved"
+
+msgid "JOURNEY_BOSS_RESTORED"
+msgstr "Checkpoint restored · Boss already defeated"
+
+msgid "JOURNEY_BOSS_FINISH_CONTROL"
+msgstr "Boss defeated. Complete the marked objective."
+
+msgid "SUPPLY_REPAIR_NOTICE"
+msgstr "Field repair · Restored up to 2 health"
+
+msgid "SUPPLY_CHARGE_COUNT"
+msgstr "Overcharge %d"
+
+msgid "JOURNEY_TUNE_WEAPON"
+msgstr "E / X · Tune %s (%d scrap)"
+
+msgid "JOURNEY_TUNING_SAVED"
+msgstr "Weapon tuned · Upgrade saved"
+
+msgid "STAGE_MOVING_DECK"
+msgstr "Jump onto the platform as it arrives."
+
+msgid "STAGE_LIGHT_BRIDGE"
+msgstr "Cross while the light bridge is solid."
+
+msgid "EXP_TASK_SIGNAL"
+msgstr "Restore the distress relay"
+
+msgid "EXP_RADIO_SIGNAL"
+msgstr "Kaen: The beacon is working. Watch for fire from both decks."
+
+msgid "EXP_TASK_ANCHOR"
+msgstr "Release the last capture anchor"
+
+msgid "EXP_RADIO_ANCHOR"
+msgstr "Kaen: The last anchor is clear. Meet me in the rescue bay."
+
+msgid "EXP_TASK_FLIGHT_LOG"
+msgstr "Recover the flight recorder"
+
+msgid "EXP_RADIO_FLIGHT_LOG"
+msgstr "Beacon: The recovered log identifies a route through the wreckage."
+
+msgid "EXP_TASK_SALVAGE"
+msgstr "Power the salvage crane"
+
+msgid "EXP_RADIO_SALVAGE"
+msgstr "Beacon: The crane is stable. Cross the service gap to the recorder."
+
+msgid "EXP_TASK_ROSTER"
+msgstr "Recover the prisoner roster"
+
+msgid "EXP_RADIO_ROSTER"
+msgstr "Kaen: The names match the pods. Open the rail cage before we move them."
+
+msgid "EXP_TASK_CELLS"
+msgstr "Open the cellblock exit"
+
+msgid "EXP_RADIO_CELLS"
+msgstr "Kaen: The prisoners have a clear route to the transfer lift."
+
+msgid "EXP_TASK_CELL_RAIL"
+msgstr "Release the last transfer carriage"
+
+msgid "EXP_RADIO_CELL_RAIL"
+msgstr "Kaen: The last carriage is moving. Head for the rail exit."
+
+msgid "EXP_TASK_GUEST_BOOK"
+msgstr "Read the guest ledger"
+
+msgid "EXP_RADIO_GUEST_BOOK"
+msgstr "Beacon: The ledger contains a colony code. Reach the roof to verify it."
+
+msgid "EXP_TASK_HOTEL_ROOF"
+msgstr "Verify the code at the rooftop console"
+
+msgid "EXP_RADIO_HOTEL_ROOF"
+msgstr "Beacon: Code verified. The archive lift is open."
+
+msgid "EXP_TASK_PRISM"
+msgstr "Turn the third prism toward the receiver"
+
+msgid "EXP_RADIO_PRISM"
+msgstr "Siheng: Contract archive access restored. Use the splitter before the gap to power the bridge or silence the guns, then collect the original."
+
+msgid "EXP_TASK_BACKUP_EXIT"
+msgstr "Unlock the cold-vault transfer lift"
+
+msgid "EXP_RADIO_BACKUP_EXIT"
+msgstr "Beacon: The backup is intact. The lift will take you to Siheng."
+
+msgid "EXP_TASK_DISH"
+msgstr "Bring the rooftop dish online"
+
+msgid "EXP_RADIO_DISH"
+msgstr "Beacon: The dish has acquired Earth. Reach the relay to confirm the signal."
+
+msgid "EXP_TASK_EARTH_SIGNAL"
+msgstr "Confirm Earth's signal at the relay"
+
+msgid "EXP_RADIO_EARTH_SIGNAL"
+msgstr "Beacon: Signal confirmed. Earth has our location."
+
+msgid "EXP_TASK_OUTER_WALL"
+msgstr "Restore heat along the outer wall"
+
+msgid "EXP_RADIO_OUTER_WALL"
+msgstr "Lin Yuan: The return line is warm. Jump the fracture and find the infirmary hatch."
+
+msgid "EXP_TASK_INFIRMARY"
+msgstr "Unlock the infirmary access hatch"
+
+msgid "EXP_RADIO_INFIRMARY"
+msgstr "Lin Yuan: The hatch is open. Lin Lan is on the other side of the wall."
+
+msgid "EXP_TASK_THERMAL_GATE"
+msgstr "Reach the last thermal airlock"
+
+msgid "EXP_RADIO_THERMAL_GATE"
+msgstr "Lin Yuan: The return corridor will hold temperature now."
+
+msgid "EXP_TASK_SHELTER"
+msgstr "Power the heated refuge"
+
+msgid "EXP_RADIO_SHELTER"
+msgstr "Lin Lan: The refuge is ready. Clear the route to the transport."
+
+msgid "EXP_TASK_RESCUE_ROUTE"
+msgstr "Open the transport access door"
+
+msgid "EXP_RADIO_RESCUE_ROUTE"
+msgstr "Lin Lan: Keep the heaters on. We'll bring the rest of them through."
+
+msgid "EXP_TASK_PAD_POWER"
+msgstr "Restore the far loading platform"
+
+msgid "EXP_RADIO_PAD_POWER"
+msgstr "Ali: The second loading platform has power. Clear the boarding lane."
+
+msgid "EXP_TASK_BOARD_CREW"
+msgstr "Open the second boarding gate"
+
+msgid "EXP_RADIO_BOARD_CREW"
+msgstr "Ali: All four groups are heading to the transport. Hold the exit until they arrive."
+
+msgid "EXP_TASK_ACCESS"
+msgstr "Unlock the orbital inspection deck"
+
+msgid "EXP_RADIO_ACCESS"
+msgstr "Beacon: Inspection bypassed. Relay clearance to the fleet."
+
+msgid "EXP_TASK_FLEET"
+msgstr "Send clearance to the fleet"
+
+msgid "EXP_RADIO_FLEET"
+msgstr "Beacon: Clearance sent. Now get the evidence to the outer relay."
+
+msgid "EXP_TASK_RELAY"
+msgstr "Align the outer evidence relay"
+
+msgid "EXP_RADIO_RELAY"
+msgstr "Lin Lan: Relay aligned. Checkpoint saved. Verify the receiver has the complete archive."
+
+msgid "EXP_TASK_PROOF"
+msgstr "Verify the archive has reached the fleet"
+
+msgid "EXP_RADIO_PROOF"
+msgstr "Lin Lan: All ships have the original archive."
+
+msgid "EXP_TASK_ARRAY_EXIT"
+msgstr "Isolate the last emergency feeder"
+
+msgid "EXP_RADIO_ARRAY_EXIT"
+msgstr "Beacon: No bypasses remain. The Hydra bay is ahead."
+
+msgid "EXP_TASK_SHUTTLE_POWER"
+msgstr "Power the shuttle’s docking collar"
+
+msgid "EXP_RADIO_SHUTTLE_POWER"
+msgstr "Kaen: The collar has power. Clear the broken span toward the pressure lock."
+
+msgid "EXP_TASK_DEPRESSURIZE"
+msgstr "Cycle the pressure lock and signal the crew"
+
+msgid "EXP_RADIO_DEPRESSURIZE"
+msgstr "Beacon: Five groups are boarding. Move before cabin pressure runs out."
+
+msgid "JOURNEY_ARENA_ENTER"
+msgstr "Advance into the arena"
+
+msgid "JOURNEY_TRACKED_STRIKE"
+msgstr "Target locked · Move out of the marked column"
+
+msgid "COLOSSUS_GEYSER"
+msgstr "Pressure geysers · Move into the gaps"
+
+msgid "COLOSSUS_RAKE"
+msgstr "Descending laser · Get low"
+
+msgid "COLOSSUS_PINCER"
+msgstr "Twin magnetic walls · Slip past the columns"
+
+msgid "COLOSSUS_RAILFAN"
+msgstr "Twin rail fans · Watch the high and low lanes"
+
+msgid "REVIEW_PUMP_CHOICE"
+msgstr "Run the pump under fire to vent · Clear defenders first to power the lift"
+
+msgid "REVIEW_PUMP_HOLD"
+msgstr "Hold E / X to cut turret power and extend the catwalk"
+
+msgid "REVIEW_PUMP_OPEN"
+msgstr "Sumi: The power is cut and the catwalk is out. Watch for any remaining patrols."
+
+msgid "REVIEW_MIDPOINT_SAVED"
+msgstr "Midpoint saved · Salvage basket online"
+
+msgid "REVIEW_MIDPOINT_RESTORED"
+msgstr "Returned to the checkpoint by the salvage basket"
+
+msgid "REVIEW_EMP_SWITCH"
+msgstr "4 / D-pad left or right: Equip EMP to drop the guard's shield."
+
+msgid "REVIEW_EMP_READY"
+msgstr "J / RB: Hit the guard with EMP. Follow up while its shield is down."
+
+msgid "REVIEW_EMP_SUCCESS"
+msgstr "Defense interrupted · Attack before the shield returns."
+
+msgid "PULSE_BENCH_TITLE"
+msgstr "Pulse tool workbench"
+
+msgid "PULSE_BENCH_EFFECT"
+msgstr "Shared firepower upgrade · grip and muzzle stay in place"
+
+msgid "PULSE_BENCH_NOW"
+msgstr "Current · S%d"
+
+msgid "PULSE_BENCH_NEXT"
+msgstr "After upgrade · S%d"
+
+msgid "PULSE_PROFILE_1"
+msgstr "Short receiver · single power feed"
+
+msgid "PULSE_PROFILE_2"
+msgstr "Cooling fins · backpack power module"
+
+msgid "PULSE_PROFILE_3"
+msgstr "Braced receiver · twin power supply"
+
+msgid "PULSE_BENCH_COST"
+msgstr "Upgrade costs %d scrap    ·    You have %d"
+
+msgid "PULSE_BENCH_POOR"
+msgstr "Not enough scrap · requires %d, you have %d"
+
+msgid "PULSE_BENCH_FIRE"
+msgstr "Preview shot · J / RB"
+
+msgid "PULSE_BENCH_CLOSE"
+msgstr "Back · Esc / B"
+
+msgid "PULSE_BENCH_CONFIRM"
+msgstr "Buy · E / X"
+
+msgid "PULSE_BENCH_OPEN"
+msgstr "E / X · Compare pulse tool upgrades"
+
+msgid "PULSE_UPGRADED"
+msgstr "Pulse tool and backpack power upgraded. Checkpoint updated."
+
+msgid "PULSE_CARGO_LINK"
+msgstr "A-Li: Jump from the rail to the two cargo decks. Shoot the power box above or aim up at the cannon from a deck."
+
+msgid "PULSE_RELAY_OFF"
+msgstr "Cargo cannon is offline. The upper deck is clear."
+
+msgid "JOURNEY_ENEMY_CARGO_TURRET"
+msgstr "Cargo cannon · move out of its aim or shoot the linked breaker"
+
+msgid "PULSE_VENT_HOLD"
+msgstr "Hold E / X to cut turret power and vent the lower route"
+
+msgid "PULSE_KEEP_PRESSURE"
+msgstr "Hold E / X to open the hatch and power the upper float"
+
+msgid "PULSE_TIDE_VENTED"
+msgstr "Sumi: The gun and jets are off. Follow the lower treads to the reservoir bank."
+
+msgid "PULSE_TIDE_POWERED"
+msgstr "Sumi: Ride the lift, then jump onto the high catwalk. Wait for the overhead jet to stop."
+
+msgid "PULSE_SALVAGE_CROSSING"
+msgstr "Ride to the end of the rail, then sprint-jump across both treads."
+
+msgid "STAGE_CHECKPOINT_SAVED"
+msgstr "Local checkpoint saved"
+
+msgid "STAGE_CHECKPOINT_RESUME"
+msgstr "Restored the last local checkpoint"
+
+msgid "LIGHT_USE_BRIDGE"
+msgstr "E / X · Route light to the bridge"
+
+msgid "LIGHT_USE_SUPPRESSION"
+msgstr "E / X · Route light to the guns"
+
+msgid "LIGHT_ROUTE_READY"
+msgstr "Beacon: Power the bridge or silence the crossing guns. Use the splitter before the gap."
+
+msgid "LIGHT_BRIDGE_ACTIVE"
+msgstr "Bridge powered. Watch for amber flashes before each shutdown."
+
+msgid "LIGHT_SUPPRESSION_ACTIVE"
+msgstr "Guns offline. Let existing shots pass, then cross on the three maintenance treads."
+
+msgid "CONVOY_REPAIR"
+msgstr "Hold E / X to restart the heater"
+
+msgid "CONVOY_WAIT"
+msgstr "Wait for the heater to dock. If it is stalled, clear the crawler or hold E / X at the car."
+
+msgid "CONVOY_BLOCKED"
+msgstr "A-Li: The heater is blocked. Take out the repair crawler or restart the car from the rail."
+
+msgid "CONVOY_RESUMED"
+msgstr "Heater moving. Keep the boarding route clear."
+
+msgid "HYDRA_RETREAT_OPEN"
+msgstr "Rear deck unlocked. You have room to fall back during the charge."
+
+msgid "PORT_TITLE"
+msgstr "Quarantine Pier"
+
+msgid "PORT_INTRO"
+msgstr "Beacon: Earth has cleared us to dock. Two Company trackers followed us through the jump."
+
+msgid "PORT_SCAN"
+msgstr "Scan the quarantine deck"
+
+msgid "PORT_SCAN_DONE"
+msgstr "Beacon: Shut down the first tracker or shoot its amber power relay across the gap."
+
+msgid "PORT_OUTER"
+msgstr "Stop the tracker or shoot its power relay"
+
+msgid "PORT_OUTER_DONE"
+msgstr "Sumi: Outer pier is clear. The remaining trackers are broadcasting ahead."
+
+msgid "PORT_SIGNAL"
+msgstr "Shoot the signal lock and clear the pursuing drones"
+
+msgid "PORT_SHOOT_LOCK"
+msgstr "Aim at the yellow signal lock and fire with J / RB"
+
+msgid "PORT_AIM_LOCK"
+msgstr "Fire at the yellow light with J / RB · Angle aim with I / K or the right stick"
+
+msgid "BOSS_VICTORY_NEXT"
+msgstr "Boss defeated · Press E / X to continue"
+
+msgid "PORT_TRACKER_OFF"
+msgstr "Tracker disconnected. Open the outer hatch."
+
+msgid "PORT_LOCK_OFF"
+msgstr "Signal cut. Stop the remaining trackers."
+
+msgid "PORT_SIGNAL_DONE"
+msgstr "Beacon: Signal is gone. We can bring the Swallow in."
+
+msgid "PORT_DOCK"
+msgstr "Clear the Swallow for docking"
+
+msgid "PORT_DOCK_DONE"
+msgstr "Sumi: The berth is clear. We're home."
+
+msgid "MODULE_BENCH_TITLE"
+msgstr "%s workbench"
+
+msgid "MODULE_BENCH_OPEN"
+msgstr "E / X · Compare weapon upgrades"
+
+msgid "BENCH_SHOW_BASIC"
+msgstr "Firepower · Shift / LB"
+
+msgid "BENCH_SHOW_TUNING"
+msgstr "Tuning · Shift / LB"
+
+msgid "BENCH_TUNING_EFFECT"
+msgstr "Module tuning · press J / RB to compare its effect"
+
+msgid "BENCH_ALREADY_TUNED"
+msgstr "This module's tuning is already installed"
+
+msgid "BENCH_SCATTER_RANGE"
+msgstr "Full-power range · %.0f"
+
+msgid "BENCH_RAIL_LIMIT"
+msgstr "Targets pierced · %d"
+
+msgid "BENCH_EMP_STUN"
+msgstr "Stun duration · %.2f s"
+
+msgid "BENCH_MORTAR_RADIUS"
+msgstr "Blast radius · %.0f"
+
+msgid "BENCH_PELLET_DAMAGE"
+msgstr "Close-range damage per pellet · %d"
+
+msgid "BENCH_DAMAGE"
+msgstr "Base damage per shot · %d"
+
+msgid "BENCH_PULSE_DAMAGE_HITS"
+msgstr "%d damage · %d hits to break"
+
+msgid "BENCH_PULSE_TARGET"
+msgstr "Same target · 01-2 guard · %d HP · no overcharge"
+
+msgid "BENCH_PULSE_SHARED"
+msgstr "Shared base firepower · applies to all weapons"
+
+msgid "REVIEW_CONVOY_RUNNING"
+msgstr "RUNNING"
+
+msgid "REVIEW_CONVOY_STOPPED"
+msgstr "STOPPED"
+
+msgid "REVIEW_LAST_GROUP"
+msgstr "LAST GROUP →"
+
+msgid "GEAR_LOW_GRAVITY"
+msgstr "0.58 G · mag boots"
+
+msgid "GEAR_BUFFER_READY"
+msgstr "Buffer ready"
+
+msgid "GEAR_BUFFER_SPENT"
+msgstr "Buffer spent"
+
+msgid "GEAR_BUFFER_INSTALL"
+msgstr "E / X · Install buffer capacitor"
+
+msgid "GEAR_BUFFER_INSTALLED"
+msgstr "Buffer installed. It absorbs 1 point of damage and recharges at a checkpoint."
+
+msgid "GEAR_BUFFER_HIT"
+msgstr "Buffer absorbed 1 damage. It will recharge at the next checkpoint."
+
+msgid "ROUTE_UPLINK_ACTIVE"
+msgstr "Overhead defense offline"
+
+msgid "ROUTE_PERIMETER_ACTIVE"
+msgstr "Ground defense offline"
+
+msgid "TWIN_ARM_LEFT_OFF"
+msgstr "Left arm disabled. Its slam and its half of the pincer are offline."
+
+msgid "TWIN_ARM_RIGHT_OFF"
+msgstr "Right arm disabled. Its slam and its half of the pincer are offline."
+
+msgid "MAGNET_LAND_FIRST"
+msgstr "Land on the lit cargo deck"
+
+msgid "MAGNET_NEXT_JUMP"
+msgstr "Once landed, hold Space or controller A to reach the far-bank marker."
+
+msgid "TIDE_APPROACH_READY"
+msgstr "Saved before the choice. Run the pump under fire to vent, or clear defenders first to power the lift."
+
+msgid "TIDE_MERGE_LOW_RESUME"
+msgstr "Reservoir bank restored. The tide lock is vented and the lower jets are off."
+
+msgid "TIDE_MERGE_HIGH_RESUME"
+msgstr "Reservoir bank restored. The tide lock is pressurized and the lift is running."
+
+msgid "TIDE_HIGH_SIGN"
+msgstr "PRESSURE · LIFT"
+
+msgid "TIDE_LOW_SIGN"
+msgstr "VENT · TREADS"
+
+msgid "CONVOY_PREPARED"
+msgstr "Heater docked. Checkpoint saved before the broadcast. Signal all three groups when ready."
+
+msgid "CONVOY_SHOOTING_SIGN"
+msgstr "FIRING STEP"
+
+msgid "CONVOY_CART_DOCKED"
+msgstr "Docked"
+
+msgid "EARLY_CARGO_CHOICE"
+msgstr "Ride up to cut power / fight below for scrap"
+
+msgid "EARLY_DRILL_START"
+msgstr "Hold E / X · cut the entry feeder and start"
+
+msgid "EARLY_DRILL_LOW"
+msgstr "Low service bay · watch strike markers"
+
+msgid "EARLY_SCATTER_RANGE"
+msgstr "Pulse from cover; try Scatter around the near corner"
+
+msgid "EARLY_SCATTER_TRIAL"
+msgstr "Sumi: Try one torpedo drone first. More pellets connect up close."
+
+msgid "EARLY_SCATTER_FOLLOWUP"
+msgstr "Sumi: Two more ahead. Stay back with Pulse or close in with Scatter."
+
+msgid "EARLY_SCHOOL"
+msgstr "Beyond the glass · the old school"
+
+msgid "EARLY_DRY_ROUTE"
+msgstr "Old City · upper catwalk"
+
+msgid "EARLY_STOCK"
+msgstr "Seal stock / original work order"
+
+msgid "EARLY_PUMP_BRIDGE"
+msgstr "Sumi: Check valve locked, service board lowered. Cross to the probe; approach saved."
+
+msgid "EARLY_PUMP_STATUS"
+msgstr "Emergency circuit · %d / 4 stages"
+
+msgid "EARLY_WATER_SEAL"
+msgstr "Supply feeder · awaiting isolation"
+
+msgid "EARLY_WATER_SEALED"
+msgstr "Supply isolated · waterline settling"
+
+msgid "MIDDLE_ANCHOR_BASKET"
+msgstr "BASKET · JUMP AT RAIL END"
+
+msgid "MIDDLE_ANCHOR_LOW"
+msgstr "TREADS · SPRINT-JUMP"
+
+msgid "MIDDLE_ANCHOR_SAFE"
+msgstr "FAR BANK · LAND TO SAVE"
+
+msgid "MIDDLE_ROSTER_NAMES"
+msgstr "CELL ID → NAME"
+
+msgid "MIDDLE_TWIN_TARGETS"
+msgstr "ARM FIRST / CORE FIRST"
+
+msgid "MIDDLE_HOTEL_SHIP"
+msgstr "COUNTER · READ SHIP ID"
+
+msgid "MIDDLE_HOTEL_BOOK"
+msgstr "GUEST BOOK · MATCH SHIP ID"
+
+msgid "MIDDLE_INDEX"
+msgstr "INDEX · ROUTE INCOMPLETE"
+
+msgid "MIDDLE_PAPER"
+msgstr "PAPER · VERIFY, THEN SAVE"
+
+msgid "MIDDLE_ARCHIVE_PAIR"
+msgstr "TWO MOVES, THEN CORE"
+
+msgid "MIDDLE_MESSAGE_HOME"
+msgstr "MESSAGE · GRANDMA’S HOME"
+
+msgid "MIDDLE_MESSAGE_PEOPLE"
+msgstr "MESSAGE · THE COLONIES"
+
+msgid "MIDDLE_MESSAGE_SENT"
+msgstr "EVIDENCE + MESSAGE SENT"
+
+msgid "LATE_FLANK_ROUTE"
+msgstr "Walk below or jump to flank"
+
+msgid "LATE_SKULL_REHEARSAL"
+msgstr "Jump over the leading edge of the molten wave"
+
+msgid "LATE_ROUTE_PREVIEW"
+msgstr "Check: overhead or ground defenses offline"
+
+msgid "LATE_RIFT_PAIR"
+msgstr "Both passes: duck high, jump low"
+
+msgid "LATE_RETREAT_OPEN"
+msgstr "Retreat unlocked · left deck available"
+
+msgid "LATE_RETREAT_LOCK"
+msgstr "Shoot the left lock to open a retreat"
+
+msgid "LATE_PORT_SCAN"
+msgstr "01 Clearance"
+
+msgid "LATE_PORT_SIGNAL"
+msgstr "02 Signal clear"
+
+msgid "LATE_PORT_BERTH"
+msgstr "03 Berth open"
+
+msgid "LATE_FERRY_WAIT"
+msgstr "Heated ferry · board to depart"
+
+msgid "LATE_FERRY_RUNNING"
+msgstr "Heated ferry · return service"
+
+msgid "MAGNET_FIRST_HOLD"
+msgstr "Hold Space or controller A to reach the lit cargo deck."
+
+msgid "CROWN_GROUND_ROUTE"
+msgstr "Ground route · watch for electrical arcs."
+
+msgid "DRILL_LOCATE_FEEDER"
+msgstr "Find the feeder switch at the entrance"
+
+msgid "TIDE_PUMP_FROM_SIDE"
+msgstr "Jump onto the service deck to use the control"
+
+msgid "EXP_TASK_HARBOR_POWER"
+msgstr "Reach the power terminal on the far bank"
+
+msgid "EXP_RADIO_HARBOR_POWER"
+msgstr "Sumi: The terminal recognized the submersible. The next tide gate is open."
+
+msgid "EXP_TASK_REFINERY_RELEASE"
+msgstr "Bring the maintenance log to the far airlock"
+
+msgid "EXP_RADIO_REFINERY_RELEASE"
+msgstr "Sumi: The airlock accepted the log. The pump room is just ahead."
+ 
+msgid "EXTENSION_READY"
+msgstr "Ahead is clear to enter. Approach checkpoint saved."
+
+msgid "EXTENSION_RESTORED"
+msgstr "Approach checkpoint restored"
+
+msgid "TIDEMAW_SECOND_GEYSER"
+msgstr "Tidemaw · Side jets next. Move into a faded column."
+
+msgid "SALVAGE_FAR_SAVED"
+msgstr "Far-bank checkpoint saved"
+
+msgid "SALVAGE_FAR_RESTORED"
+msgstr "Far-bank checkpoint restored"
+
+msgid "EVAC_SHUTTLE_READY"
+msgstr "Crew at the shuttle. Use the terminal."
+
+msgid "TITLE_START"
+msgstr "Begin journey"
+
+msgid "TITLE_BRAND"
+msgstr "Go Home"
+
+msgid "TITLE_SUBTITLE"
+msgstr "Beyond the Stars"
+
+msgid "TITLE_CONTINUE"
+msgstr "Continue journey"
+
+msgid "TITLE_NEW"
+msgstr "New journey"
+
+msgid "TITLE_COMPLETION"
+msgstr "View ending"
+
+msgid "TITLE_COMPLETE"
+msgstr "Journey complete"
+
+msgid "TITLE_CONTROLS"
+msgstr "Controls"
+
+msgid "TITLE_CONTROLS_BODY"
+msgstr ""
+"Move  A/D or arrows  ·  Left stick\n"
+"Sprint  Shift  ·  LB\n"
+"Jump  Space  ·  A\n"
+"Fire  J  ·  RB    Aim  I/K  ·  Right stick\n"
+"Interact  E  ·  X    Crouch  S  ·  B\n"
+"Retry checkpoint  R  ·  Y"
+
+msgid "TITLE_QUIT"
+msgstr "Quit"
+
+msgid "TITLE_MENU"
+msgstr "Main menu"
+
+msgid "TITLE_NEW_CONFIRM"
+msgstr "Start over from the prologue? Your current progress will be replaced. Language and audio settings will be kept."
+
+msgid "TITLE_SAVE_ERROR"
+msgstr "Could not move the existing save. Try again after checking the save directory."

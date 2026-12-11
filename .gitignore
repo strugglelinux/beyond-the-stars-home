@@ -1,0 +1,7 @@
+.godot/
+.DS_Store
+__pycache__/
+override.cfg
+export_credentials.cfg
+/builds/
+/web-game/dist/
